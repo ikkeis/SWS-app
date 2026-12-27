@@ -34,7 +34,7 @@
     check.onclick=function(){
       if(!window.confirm(en?'Reload the latest app? Unsaved changes may be lost. Saved data will not be deleted.':'最新版を再読み込みしますか？ 未保存の変更は失われる場合があります。保存済みデータは削除しません。'))return;
       const u=new URL('index.html',location.href);
-      u.searchParams.set('_sws','sws-score-dev-4.961-recovery-'+Date.now());
+      u.searchParams.set('_sws','sws-score-dev-4.962-recovery-'+Date.now());
       location.replace(u.href);
     };
   },{once:true});
@@ -47,7 +47,7 @@ for(const button of document.querySelectorAll('[data-sws-theme-choice]'))button.
 if(save)try{localStorage.setItem(key,value)}catch(e){}
 }
 window.swsApplyTheme=apply;window.swsGetTheme=()=>active;apply(active);})();
-</script><meta property="og:title" content="SWS SCORE"><meta property="og:type" content="website"><meta property="og:url" content="https://sws-archery.github.io/"><meta property="og:image" content="https://sws-archery.github.io/apple-touch-icon-beige.png"><meta name="sws-version" content="4.961"><link rel="apple-touch-icon" href="apple-touch-icon-beige.png"><link rel="icon" type="image/png" href="apple-touch-icon-beige.png"><meta name="apple-mobile-web-app-title" content="SWS SCORE β"><style>*{box-sizing:border-box}body{margin:0;background:var(--sws-bg-151a17,#151a17);color:var(--sws-fg-f5f3ed,#f5f3ed);font:16px system-ui,sans-serif}main{max-width:650px;margin:auto;padding:18px}header{display:flex;align-items:center;gap:14px;margin-bottom:20px}.logo{background:var(--sws-bg-d8c7a6,#d8c7a6);color:var(--sws-fg-202722,#202722);padding:12px;border-radius:12px;font-weight:900;font-size:26px}h1{margin:0;font-size:25px}small{color:var(--sws-fg-b7bdb5,#b7bdb5)}section{background:var(--sws-bg-222b25,#222b25);border-radius:16px;padding:16px;margin:12px 0}label{display:block;margin:8px 0}select,input,button{font:inherit;color:inherit;background:var(--sws-bg-35433a,#35433a);border:1px solid var(--sws-edge-526257,#526257);border-radius:9px;padding:10px}select,input{max-width:100%}button{cursor:pointer}button.primary{background:var(--sws-bg-d8c7a6,#d8c7a6);color:var(--sws-fg-202722,#202722);font-weight:bold}button:disabled{opacity:.4}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}.stats div{background:var(--sws-bg-303c33,#303c33);padding:10px;border-radius:10px}.stats strong{display:block;font-size:22px}#total{font-size:54px;color:var(--sws-fg-e1d0ab,#e1d0ab);font-weight:800}svg{display:block;width:100%;max-width:480px;margin:auto;touch-action:manipulation}#end{display:flex;gap:6px;justify-content:center;margin:12px 0}#end span{background:var(--sws-bg-35433a,#35433a);border-radius:8px;padding:10px;min-width:34px;text-align:center}#buttons button{flex:1;min-width:42px}table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px 3px;border-bottom:1px solid var(--sws-edge-526257,#526257);text-align:left}h2{font-size:18px;margin:0 0 10px}.muted{color:var(--sws-fg-b7bdb5,#b7bdb5);font-size:13px}.logo{background:#f5f0e5;padding:8px;flex:0 0 100px;display:flex;align-items:center;justify-content:center}.logo img{display:block;width:100%;height:auto}.end-row{display:grid;grid-template-columns:36px repeat(var(--per),minmax(0,1fr)) 46px;gap:3px;align-items:center;padding:7px 0;border-bottom:1px solid var(--sws-edge-526257,#526257);text-align:center;font-variant-numeric:tabular-nums}.end-row span{min-width:0}.end-row strong{color:var(--sws-fg-e1d0ab,#e1d0ab)}.end-head{font-size:12px;color:var(--sws-fg-b7bdb5,#b7bdb5)}.subtotal{display:flex;justify-content:space-between;padding:10px 6px;background:var(--sws-bg-35433a,#35433a);border-radius:6px;margin:4px 0;color:var(--sws-fg-e1d0ab,#e1d0ab);font-weight:bold}.grand{background:var(--sws-bg-d8c7a6,#d8c7a6);color:var(--sws-fg-202722,#202722)}.reset-overlay{position:fixed;inset:0;z-index:999;background:#000a;display:flex;align-items:center;justify-content:center;padding:20px}.reset-overlay[hidden]{display:none}.reset-panel{background:var(--sws-bg-222b25,#222b25);border:1px solid var(--sws-edge-526257,#526257);border-radius:16px;padding:20px;width:100%;max-width:360px}.reset-panel .row{justify-content:flex-end}#buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#buttons button{min-height:48px;font-size:22px;font-weight:bold;touch-action:manipulation}#buttons button.selected{background:var(--sws-bg-199ac0,#199ac0);color:var(--sws-fg-fff,#fff);border-color:var(--sws-edge-8bd8ef,#8bd8ef)}#enterScore{grid-column:1/-1}#pendingScore{text-align:center;font-size:18px;margin:8px 0;color:var(--sws-fg-e1d0ab,#e1d0ab)}#end[hidden]{display:none}.entry-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:start}.score-side,.key-side{min-width:0}.key-side{position:sticky;top:8px}#buttons{gap:4px}#buttons button{min-width:0;padding:6px 0;font-size:20px;min-height:44px}#enterScore{font-size:14px!important}#pendingScore{font-size:12px;min-height:32px}.end-row{display:block;padding:6px 0}.end-label{display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px}.arrow-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}.arrow-grid span{background:var(--sws-bg-35433a,#35433a);border-radius:4px;padding:5px 0;font-size:16px}.subtotal{font-size:11px;gap:3px;flex-wrap:wrap}.score-side h2{font-size:15px}.end-row.active{border:1px solid var(--sws-edge-d8c7a6,#d8c7a6);border-radius:6px;padding:5px} @media(max-width:420px){main{padding:8px}section{padding:10px}.entry-layout{gap:7px}}  .end-row,.end-row.active{display:grid;grid-template-columns:minmax(18px,0.65fr) minmax(0,3fr) minmax(26px,0.95fr);gap:0;padding:0;border:1px solid var(--sws-edge-526257,#526257);border-radius:4px;overflow:hidden;margin:3px 0;align-items:stretch}.end-row.active{border-color:var(--sws-edge-d8c7a6,#d8c7a6)}.end-number,.end-total{display:flex;align-items:center;justify-content:center;font-size:13px;background:var(--sws-bg-303c33,#303c33)}.end-number{border-right:1px solid var(--sws-edge-526257,#526257)}.end-total{border-left:1px solid var(--sws-edge-526257,#526257)}.arrow-grid{gap:0}.arrow-grid span{border-radius:0;border-right:1px solid var(--sws-edge-526257,#526257);border-bottom:1px solid var(--sws-edge-526257,#526257);padding:5px 0;font-size:13px}.arrow-grid span:nth-child(3n){border-right:0}.arrow-grid span:nth-last-child(-n+3){border-bottom:0}main{max-width:760px;padding:8px}.top-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;align-items:stretch}.setup-side,.total-side{min-width:0;background:var(--sws-bg-222b25,#222b25);border-radius:10px;padding:8px;margin:0}.setup-side section{padding:0;margin:0;background:none}.setup-side header{gap:6px;margin:0 0 8px}.setup-side .logo{flex:0 0 42px;padding:4px;border-radius:6px}.setup-side h1{font-size:14px}.setup-side header small{font-size:8px;display:block}.setup-side .row{gap:3px}.setup-side label{font-size:11px;margin:3px 0}.setup-side select,.setup-side input{font-size:12px;padding:5px 3px;max-width:100%}.setup-side #goal{width:65px!important}.total-side #total{font-size:clamp(30px,7vw,54px)}.total-side .stats{gap:3px}.total-side .stats div{padding:5px 1px;border-radius:4px;min-width:0}.total-side .stats small{font-size:9px;white-space:nowrap}.total-side .stats strong{font-size:clamp(11px,3vw,20px);white-space:nowrap}.total-side #progress{font-size:11px}.entry-section{padding:6px;margin:6px 0;border-radius:8px}.entry-layout{gap:6px}.key-side{top:4px}.score-side h2{font-size:12px;margin:0 0 4px}#currentEnd .end-row{margin:0 0 4px}#pendingScore{min-height:0;margin:3px 0;font-size:11px}#stage{font-size:12px;margin:8px 0 3px}#target{max-width:260px}.end-row{margin:0 0 2px}.entry-section .arrow-grid span{padding:5px 0} .top-layout{position:sticky;top:0;z-index:10;background:var(--sws-bg-151a17,#151a17);padding-bottom:5px;grid-template-columns:1fr 1fr}.setup-side{display:contents}.setup-side header{grid-column:1;align-self:start;background:var(--sws-bg-222b25,#222b25);padding:8px;border-radius:8px}.total-side{grid-column:2;grid-row:1}.setup-side section{grid-column:1/-1;grid-row:2;background:var(--sws-bg-222b25,#222b25);padding:6px;border-radius:8px}.choice{display:inline-flex;gap:2px;flex-wrap:wrap;vertical-align:middle}.choice button{font-size:12px;padding:5px 7px;border-radius:3px}.choice button[hidden],#otherVenue[hidden],select[hidden]{display:none!important}.choice button.on{background:var(--sws-bg-d8c7a6,#d8c7a6);color:var(--sws-fg-202722,#202722);font-weight:bold}.setup-side label{display:inline-block}.setup-side .row{gap:8px}.entry-section .arrow-grid span{font-size:18px;font-weight:600;padding:6px 0}.end-number,.end-total{font-size:16px}.key-side{position:static}#venue{width:100%;font-size:13px}#otherVenue{width:100%}#month,#day{width:48px}.setup-side section label{font-size:12px} .top-layout{grid-template-columns:minmax(0,1fr) auto;gap:4px;padding-bottom:4px}.setup-side header{margin:0;padding:5px;align-self:stretch}.total-side{padding:4px 8px;min-width:92px;align-self:stretch;display:flex;flex-direction:column;justify-content:center}.total-side .stats,.total-side #progress{display:none}.total-side small{font-size:10px}.total-side #total{font-size:28px;line-height:1.1}.total-side #max{font-size:12px}.setup-side section{padding:4px 6px}.setup-side .row{gap:4px 8px}.choice-field{font-size:11px;display:flex;align-items:center;gap:3px;white-space:nowrap}.choice{flex-wrap:nowrap;gap:2px}.choice button{padding:4px 6px;min-height:28px;touch-action:manipulation}.setup-side label{margin:2px 0}.setup-side #venue{width:auto;max-width:calc(100% - 30px);font-size:12px}.setup-side #goal{width:48px!important}.setup-side #month,.setup-side #day{width:38px}.entry-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5px}#buttons button:not(#enterScore){aspect-ratio:1/1;min-height:0;width:100%;padding:0;font-size:clamp(20px,6vw,32px)}#buttons #enterScore{aspect-ratio:auto;min-height:0;height:auto;width:100%;padding:0;font-size:clamp(20px,6vw,32px)!important}#buttons{grid-auto-rows:1fr}.entry-section .arrow-grid span{font-size:clamp(19px,5.2vw,28px);font-weight:750;padding:5px 0;line-height:1.15}.end-number,.end-total{font-size:clamp(16px,4.5vw,23px);font-weight:700}.end-row,.end-row.active{grid-template-columns:minmax(18px,.65fr) minmax(0,3fr) minmax(27px,1fr)}.setup-side section{position:relative;z-index:1}.choice button{position:relative;z-index:2}/* 2.4: readable setup controls */
+</script><meta property="og:title" content="SWS SCORE"><meta property="og:type" content="website"><meta property="og:url" content="https://sws-archery.github.io/"><meta property="og:image" content="https://sws-archery.github.io/apple-touch-icon-beige.png"><meta name="sws-version" content="4.962"><link rel="apple-touch-icon" href="apple-touch-icon-beige.png"><link rel="icon" type="image/png" href="apple-touch-icon-beige.png"><meta name="apple-mobile-web-app-title" content="SWS SCORE β"><style>*{box-sizing:border-box}body{margin:0;background:var(--sws-bg-151a17,#151a17);color:var(--sws-fg-f5f3ed,#f5f3ed);font:16px system-ui,sans-serif}main{max-width:650px;margin:auto;padding:18px}header{display:flex;align-items:center;gap:14px;margin-bottom:20px}.logo{background:var(--sws-bg-d8c7a6,#d8c7a6);color:var(--sws-fg-202722,#202722);padding:12px;border-radius:12px;font-weight:900;font-size:26px}h1{margin:0;font-size:25px}small{color:var(--sws-fg-b7bdb5,#b7bdb5)}section{background:var(--sws-bg-222b25,#222b25);border-radius:16px;padding:16px;margin:12px 0}label{display:block;margin:8px 0}select,input,button{font:inherit;color:inherit;background:var(--sws-bg-35433a,#35433a);border:1px solid var(--sws-edge-526257,#526257);border-radius:9px;padding:10px}select,input{max-width:100%}button{cursor:pointer}button.primary{background:var(--sws-bg-d8c7a6,#d8c7a6);color:var(--sws-fg-202722,#202722);font-weight:bold}button:disabled{opacity:.4}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}.stats div{background:var(--sws-bg-303c33,#303c33);padding:10px;border-radius:10px}.stats strong{display:block;font-size:22px}#total{font-size:54px;color:var(--sws-fg-e1d0ab,#e1d0ab);font-weight:800}svg{display:block;width:100%;max-width:480px;margin:auto;touch-action:manipulation}#end{display:flex;gap:6px;justify-content:center;margin:12px 0}#end span{background:var(--sws-bg-35433a,#35433a);border-radius:8px;padding:10px;min-width:34px;text-align:center}#buttons button{flex:1;min-width:42px}table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px 3px;border-bottom:1px solid var(--sws-edge-526257,#526257);text-align:left}h2{font-size:18px;margin:0 0 10px}.muted{color:var(--sws-fg-b7bdb5,#b7bdb5);font-size:13px}.logo{background:#f5f0e5;padding:8px;flex:0 0 100px;display:flex;align-items:center;justify-content:center}.logo img{display:block;width:100%;height:auto}.end-row{display:grid;grid-template-columns:36px repeat(var(--per),minmax(0,1fr)) 46px;gap:3px;align-items:center;padding:7px 0;border-bottom:1px solid var(--sws-edge-526257,#526257);text-align:center;font-variant-numeric:tabular-nums}.end-row span{min-width:0}.end-row strong{color:var(--sws-fg-e1d0ab,#e1d0ab)}.end-head{font-size:12px;color:var(--sws-fg-b7bdb5,#b7bdb5)}.subtotal{display:flex;justify-content:space-between;padding:10px 6px;background:var(--sws-bg-35433a,#35433a);border-radius:6px;margin:4px 0;color:var(--sws-fg-e1d0ab,#e1d0ab);font-weight:bold}.grand{background:var(--sws-bg-d8c7a6,#d8c7a6);color:var(--sws-fg-202722,#202722)}.reset-overlay{position:fixed;inset:0;z-index:999;background:#000a;display:flex;align-items:center;justify-content:center;padding:20px}.reset-overlay[hidden]{display:none}.reset-panel{background:var(--sws-bg-222b25,#222b25);border:1px solid var(--sws-edge-526257,#526257);border-radius:16px;padding:20px;width:100%;max-width:360px}.reset-panel .row{justify-content:flex-end}#buttons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#buttons button{min-height:48px;font-size:22px;font-weight:bold;touch-action:manipulation}#buttons button.selected{background:var(--sws-bg-199ac0,#199ac0);color:var(--sws-fg-fff,#fff);border-color:var(--sws-edge-8bd8ef,#8bd8ef)}#enterScore{grid-column:1/-1}#pendingScore{text-align:center;font-size:18px;margin:8px 0;color:var(--sws-fg-e1d0ab,#e1d0ab)}#end[hidden]{display:none}.entry-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:start}.score-side,.key-side{min-width:0}.key-side{position:sticky;top:8px}#buttons{gap:4px}#buttons button{min-width:0;padding:6px 0;font-size:20px;min-height:44px}#enterScore{font-size:14px!important}#pendingScore{font-size:12px;min-height:32px}.end-row{display:block;padding:6px 0}.end-label{display:flex;justify-content:space-between;font-size:12px;margin-bottom:4px}.arrow-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}.arrow-grid span{background:var(--sws-bg-35433a,#35433a);border-radius:4px;padding:5px 0;font-size:16px}.subtotal{font-size:11px;gap:3px;flex-wrap:wrap}.score-side h2{font-size:15px}.end-row.active{border:1px solid var(--sws-edge-d8c7a6,#d8c7a6);border-radius:6px;padding:5px} @media(max-width:420px){main{padding:8px}section{padding:10px}.entry-layout{gap:7px}}  .end-row,.end-row.active{display:grid;grid-template-columns:minmax(18px,0.65fr) minmax(0,3fr) minmax(26px,0.95fr);gap:0;padding:0;border:1px solid var(--sws-edge-526257,#526257);border-radius:4px;overflow:hidden;margin:3px 0;align-items:stretch}.end-row.active{border-color:var(--sws-edge-d8c7a6,#d8c7a6)}.end-number,.end-total{display:flex;align-items:center;justify-content:center;font-size:13px;background:var(--sws-bg-303c33,#303c33)}.end-number{border-right:1px solid var(--sws-edge-526257,#526257)}.end-total{border-left:1px solid var(--sws-edge-526257,#526257)}.arrow-grid{gap:0}.arrow-grid span{border-radius:0;border-right:1px solid var(--sws-edge-526257,#526257);border-bottom:1px solid var(--sws-edge-526257,#526257);padding:5px 0;font-size:13px}.arrow-grid span:nth-child(3n){border-right:0}.arrow-grid span:nth-last-child(-n+3){border-bottom:0}main{max-width:760px;padding:8px}.top-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:6px;align-items:stretch}.setup-side,.total-side{min-width:0;background:var(--sws-bg-222b25,#222b25);border-radius:10px;padding:8px;margin:0}.setup-side section{padding:0;margin:0;background:none}.setup-side header{gap:6px;margin:0 0 8px}.setup-side .logo{flex:0 0 42px;padding:4px;border-radius:6px}.setup-side h1{font-size:14px}.setup-side header small{font-size:8px;display:block}.setup-side .row{gap:3px}.setup-side label{font-size:11px;margin:3px 0}.setup-side select,.setup-side input{font-size:12px;padding:5px 3px;max-width:100%}.setup-side #goal{width:65px!important}.total-side #total{font-size:clamp(30px,7vw,54px)}.total-side .stats{gap:3px}.total-side .stats div{padding:5px 1px;border-radius:4px;min-width:0}.total-side .stats small{font-size:9px;white-space:nowrap}.total-side .stats strong{font-size:clamp(11px,3vw,20px);white-space:nowrap}.total-side #progress{font-size:11px}.entry-section{padding:6px;margin:6px 0;border-radius:8px}.entry-layout{gap:6px}.key-side{top:4px}.score-side h2{font-size:12px;margin:0 0 4px}#currentEnd .end-row{margin:0 0 4px}#pendingScore{min-height:0;margin:3px 0;font-size:11px}#stage{font-size:12px;margin:8px 0 3px}#target{max-width:260px}.end-row{margin:0 0 2px}.entry-section .arrow-grid span{padding:5px 0} .top-layout{position:sticky;top:0;z-index:10;background:var(--sws-bg-151a17,#151a17);padding-bottom:5px;grid-template-columns:1fr 1fr}.setup-side{display:contents}.setup-side header{grid-column:1;align-self:start;background:var(--sws-bg-222b25,#222b25);padding:8px;border-radius:8px}.total-side{grid-column:2;grid-row:1}.setup-side section{grid-column:1/-1;grid-row:2;background:var(--sws-bg-222b25,#222b25);padding:6px;border-radius:8px}.choice{display:inline-flex;gap:2px;flex-wrap:wrap;vertical-align:middle}.choice button{font-size:12px;padding:5px 7px;border-radius:3px}.choice button[hidden],#otherVenue[hidden],select[hidden]{display:none!important}.choice button.on{background:var(--sws-bg-d8c7a6,#d8c7a6);color:var(--sws-fg-202722,#202722);font-weight:bold}.setup-side label{display:inline-block}.setup-side .row{gap:8px}.entry-section .arrow-grid span{font-size:18px;font-weight:600;padding:6px 0}.end-number,.end-total{font-size:16px}.key-side{position:static}#venue{width:100%;font-size:13px}#otherVenue{width:100%}#month,#day{width:48px}.setup-side section label{font-size:12px} .top-layout{grid-template-columns:minmax(0,1fr) auto;gap:4px;padding-bottom:4px}.setup-side header{margin:0;padding:5px;align-self:stretch}.total-side{padding:4px 8px;min-width:92px;align-self:stretch;display:flex;flex-direction:column;justify-content:center}.total-side .stats,.total-side #progress{display:none}.total-side small{font-size:10px}.total-side #total{font-size:28px;line-height:1.1}.total-side #max{font-size:12px}.setup-side section{padding:4px 6px}.setup-side .row{gap:4px 8px}.choice-field{font-size:11px;display:flex;align-items:center;gap:3px;white-space:nowrap}.choice{flex-wrap:nowrap;gap:2px}.choice button{padding:4px 6px;min-height:28px;touch-action:manipulation}.setup-side label{margin:2px 0}.setup-side #venue{width:auto;max-width:calc(100% - 30px);font-size:12px}.setup-side #goal{width:48px!important}.setup-side #month,.setup-side #day{width:38px}.entry-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5px}#buttons button:not(#enterScore){aspect-ratio:1/1;min-height:0;width:100%;padding:0;font-size:clamp(20px,6vw,32px)}#buttons #enterScore{aspect-ratio:auto;min-height:0;height:auto;width:100%;padding:0;font-size:clamp(20px,6vw,32px)!important}#buttons{grid-auto-rows:1fr}.entry-section .arrow-grid span{font-size:clamp(19px,5.2vw,28px);font-weight:750;padding:5px 0;line-height:1.15}.end-number,.end-total{font-size:clamp(16px,4.5vw,23px);font-weight:700}.end-row,.end-row.active{grid-template-columns:minmax(18px,.65fr) minmax(0,3fr) minmax(27px,1fr)}.setup-side section{position:relative;z-index:1}.choice button{position:relative;z-index:2}/* 2.4: readable setup controls */
 .setup-side section .choice-field,.setup-side section label{font-size:14px;font-weight:600}
 .setup-side section .choice button{font-size:15px;font-weight:600;padding:4px 5px;min-height:30px}
 .setup-side section .row{gap:4px 7px;flex-wrap:wrap}
@@ -1660,9 +1660,11 @@ html[data-sws-theme="SLATE"] .potential-end-list::after{background:#45647e}
 #swsEndMemoViewer button{min-height:44px;width:100%}
 }
 @media print{#swsEndMemoViewer{display:none!important}}
-</style></head><body><div id="swsDevEntrance" role="dialog" aria-modal="true" aria-labelledby="swsDevGateTitle">
+</style>
+
+</head><body><div id="swsDevEntrance" role="dialog" aria-modal="true" aria-labelledby="swsDevGateTitle">
  <div class="gate493-panel">
-  <div class="gate493-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg><div><div class="gate493-brand">SWS SCORE</div><div class="gate493-version">DEVELOPMENT · Ver.4.961β</div></div></div>
+  <div class="gate493-head"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg><div><div class="gate493-brand">SWS SCORE</div><div class="gate493-version">DEVELOPMENT · Ver.4.962β</div></div></div>
   <h1 id="swsDevGateTitle" data-ja="開発者専用" data-en="Developer access only">開発者専用</h1>
   <p data-ja="こちらは開発版です。一般会員の方は正式版をご利用ください。" data-en="This is a development version. Please use the official release.">こちらは開発版です。一般会員の方は正式版をご利用ください。</p>
   <button id="swsGateBackup" type="button" class="gate493-backup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg><span data-ja="記録バックアップ" data-en="Back up records">記録バックアップ</span></button>
@@ -1682,7 +1684,7 @@ html[data-sws-theme="SLATE"] .potential-end-list::after{background:#45647e}
 <div class="evo-chest">
  <div class="evo-chest-handle" aria-hidden="true"></div>
  <div class="evo-chest-shell">
-  <div class="evo-chest-row evo-chest-957"><button id="focOpen" type="button" data-evo-page="foc" class="evo-chest-tool evo-chest-live" aria-label="F.O.C. TESTER"><svg class="evo-heading-icon foc-arrow" viewBox="0 0 100 56" aria-hidden="true" fill="currentColor"><path d="M9 18h80v2.5H9zM88 14l10 5.25-10 5.25zM12 18Q3 7 22 11L32 18ZM12 20.5Q3 31.5 22 27.5L32 20.5ZM62 23L49 44H75ZM44 47h36v2H44Z" fill="currentColor" stroke="none"/></svg><b>F.O.C. TESTER</b><small data-ja="重量バランス分析" data-en="Weight balance">重量バランス分析</small></button><button type="button"  data-evo-page="arrow" class="evo-chest-tool evo-chest-live" aria-label="SPINE SCALE"><svg class="evo-heading-icon evo-arrow-icon" viewBox="0 0 72 72" aria-hidden="true"><g transform="rotate(38 36 36)" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><path d="M34.5 10H37.5V64Q36 70 34.5 64Z" fill="currentColor" stroke-width=".7"/><path d="M34.5 10V4H37.5V10" fill="none" stroke-width="1.5"/><path d="M34.5 13C21 9 24 24 34.5 32Z M37.5 13C51 9 48 24 37.5 32Z" fill="currentColor" stroke-width=".8"/></g></svg><b>SPINE SCALE</b><small data-ja="スパイン分析・チューニング" data-en="Spine analysis &amp; tuning">スパイン分析・チューニング</small></button><button id="eqArrowOpen" class="evo-chest-tool evo-chest-live" type="button" aria-label="ARROW CASE"><svg class="evo-heading-icon" viewBox="0 0 64 64" aria-hidden="true"><rect x="5" y="12" width="54" height="40" rx="6"/><path d="M13 22h35l5 2-5 2H13m0 6h35l5 2-5 2H13m0 6h35l5 2-5 2H13"/></svg><b>ARROW CASE</b><small data-ja="矢の保存・管理" data-en="Saved arrows">矢の保存・管理</small></button><button id="sightMemoOpen957" class="evo-chest-tool evo-chest-live" type="button" aria-label="SIGHT MEMO"><svg class="evo-heading-icon" viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="7" width="40" height="50" rx="4"/><path d="M9 16h10M9 27h10M9 38h10M9 49h10M26 20h19M26 32h19M26 44h12"/></svg><b>SIGHT MEMO</b><small data-ja="サイト・クロール記録" data-en="Sight &amp; crawl notes">サイト・クロール記録</small></button><button type="button"  data-evo-page="aim" class="evo-chest-tool" aria-label="AIMING GAUGE"><svg class="evo-heading-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><circle cx="32" cy="32" r="25"/><circle cx="32" cy="32" r="16"/><circle cx="32" cy="32" r="6"/></svg><b>AIMING GAUGE</b><small data-ja="エイミング補正" data-en="Aiming correction">エイミング補正</small><small class="evo-under-construction" data-ja="工事中" data-en="Coming soon">工事中</small></button><button type="button"  data-evo-page="sight" class="evo-chest-tool" aria-label="SIGHT CALC"><svg class="evo-heading-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" aria-hidden="true"><circle cx="32" cy="32" r="23"/><path d="M32 2v16m0 28v16M2 32h16m28 0h16"/><circle cx="32" cy="32" r="2.4" fill="currentColor"/></svg><b>SIGHT CALC</b><small data-ja="サイト補正計算" data-en="Sight correction">サイト補正計算</small><small class="evo-under-construction" data-ja="工事中" data-en="Coming soon">工事中</small></button></div></div></div><footer class="evo-footer">Ver.4.961β</footer></section></div>
+  <div class="evo-chest-row evo-chest-957"><button id="focOpen" type="button" data-evo-page="foc" class="evo-chest-tool evo-chest-live" aria-label="F.O.C. TESTER"><svg class="evo-heading-icon foc-arrow" viewBox="0 0 100 56" aria-hidden="true" fill="currentColor"><path d="M9 18h80v2.5H9zM88 14l10 5.25-10 5.25zM12 18Q3 7 22 11L32 18ZM12 20.5Q3 31.5 22 27.5L32 20.5ZM62 23L49 44H75ZM44 47h36v2H44Z" fill="currentColor" stroke="none"/></svg><b>F.O.C. TESTER</b><small data-ja="重量バランス分析" data-en="Weight balance">重量バランス分析</small></button><button type="button"  data-evo-page="arrow" class="evo-chest-tool evo-chest-live" aria-label="SPINE SCALE"><svg class="evo-heading-icon evo-arrow-icon" viewBox="0 0 72 72" aria-hidden="true"><g transform="rotate(38 36 36)" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><path d="M34.5 10H37.5V64Q36 70 34.5 64Z" fill="currentColor" stroke-width=".7"/><path d="M34.5 10V4H37.5V10" fill="none" stroke-width="1.5"/><path d="M34.5 13C21 9 24 24 34.5 32Z M37.5 13C51 9 48 24 37.5 32Z" fill="currentColor" stroke-width=".8"/></g></svg><b>SPINE SCALE</b><small data-ja="スパイン分析・チューニング" data-en="Spine analysis &amp; tuning">スパイン分析・チューニング</small></button><button id="eqArrowOpen" class="evo-chest-tool evo-chest-live" type="button" aria-label="ARROW CASE"><svg class="evo-heading-icon" viewBox="0 0 64 64" aria-hidden="true"><rect x="5" y="12" width="54" height="40" rx="6"/><path d="M13 22h35l5 2-5 2H13m0 6h35l5 2-5 2H13m0 6h35l5 2-5 2H13"/></svg><b>ARROW CASE</b><small data-ja="矢の保存・管理" data-en="Saved arrows">矢の保存・管理</small></button><button id="sightMemoOpen957" class="evo-chest-tool evo-chest-live" type="button" aria-label="SIGHT MEMO"><svg class="evo-heading-icon" viewBox="0 0 64 64" aria-hidden="true"><rect x="14" y="7" width="40" height="50" rx="4"/><path d="M9 16h10M9 27h10M9 38h10M9 49h10M26 20h19M26 32h19M26 44h12"/></svg><b>SIGHT MEMO</b><small data-ja="サイト・クロール記録" data-en="Sight &amp; crawl notes">サイト・クロール記録</small></button><button type="button"  data-evo-page="aim" class="evo-chest-tool" aria-label="AIMING GAUGE"><svg class="evo-heading-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><circle cx="32" cy="32" r="25"/><circle cx="32" cy="32" r="16"/><circle cx="32" cy="32" r="6"/></svg><b>AIMING GAUGE</b><small data-ja="エイミング補正" data-en="Aiming correction">エイミング補正</small><small class="evo-under-construction" data-ja="工事中" data-en="Coming soon">工事中</small></button><button type="button"  data-evo-page="sight" class="evo-chest-tool" aria-label="SIGHT CALC"><svg class="evo-heading-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" aria-hidden="true"><circle cx="32" cy="32" r="23"/><path d="M32 2v16m0 28v16M2 32h16m28 0h16"/><circle cx="32" cy="32" r="2.4" fill="currentColor"/></svg><b>SIGHT CALC</b><small data-ja="サイト補正計算" data-en="Sight correction">サイト補正計算</small><small class="evo-under-construction" data-ja="工事中" data-en="Coming soon">工事中</small></button></div></div></div><footer class="evo-footer">Ver.4.962β</footer></section></div>
 <div id="sight960Dialog" class="reset-overlay evo-overlay" hidden>
  <section class="reset-panel evo-panel sight960-panel" role="dialog" aria-modal="true" aria-labelledby="sight960Title">
   <header class="evo-head evo-nav"><svg class="evo-heading-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><rect x="14" y="7" width="40" height="50" rx="4"/><path d="M9 16h10M9 27h10M9 38h10M9 49h10M26 20h19M26 32h19M26 44h12"/></svg><div class="evo-nav-title"><small>TOOL BOX</small><h2 id="sight960Title">SIGHT MEMO</h2></div><button type="button" id="sight960Back" class="evo-back"><span data-ja="戻る" data-en="Back">戻る</span></button></header>
@@ -1714,8 +1716,8 @@ html[data-sws-theme="SLATE"] .potential-end-list::after{background:#45647e}
  <small class="tune954-label"><span data-ja="その他の調整方向" data-en="OTHER ADJUSTMENT DIRECTIONS">その他の調整方向</span></small>
  <div class="tune954-directions"><div><small><span data-ja="スパイン" data-en="SPINE">スパイン</span></small><b id="evoDirSpine">—</b></div><div><small><span data-ja="シャフト長" data-en="SHAFT LENGTH">シャフト長</span></small><b id="evoDirLength">—</b></div><div><small><span data-ja="ポンド" data-en="LIMB WEIGHT">ポンド</span></small><b id="evoDirWeight">—</b></div></div>
 </section>
-<div class="arrow955-context"><div id="evoFocSummary" class="study952-context"></div></div><div class="tuning957-footer"><div class="tuning957-tabs" role="group" aria-label="Tuning tools"><button type="button" id="evoToFoc" aria-pressed="false">F.O.C. TESTER</button><button type="button" aria-pressed="true" disabled>SPINE SCALE</button></div><button type="button" class="tuning957-save" id="evoStudySave" data-ja="矢の情報を保存する" data-en="Save arrow information">矢の情報を保存する</button></div><p id="evoStudyStatus" role="status" hidden></p>
-<footer class="evo-footer"><span data-ja="※標準荷重：ピンを2.5mm押し込んだ時の350gf（SWS暫定基準）。" data-en="Reference: 350gf at 2.5mm pin travel (provisional SWS standard).">※標準荷重：ピンを2.5mm押し込んだ時の350gf（SWS暫定基準）。</span><br><span data-ja="※Beiter実測の目安：1回転＝1mm、1/4回転につき約20gf。" data-en="Beiter test approximation: 1 turn = 1mm, about 20gf per 1/4 turn.">※Beiter実測の目安：1回転＝1mm、1/4回転につき約20gf。</span><br>SWS TUNING LAB · Ver.4.961β<br><span data-ja="参考値・実射にてご確認ください。" data-en="Estimates only. Verify by shooting.">参考値・実射にてご確認ください。</span></footer>
+<div class="arrow955-context"><div id="evoFocSummary" class="study952-context"></div></div><div class="tuning957-footer"><div class="tuning957-tabs" role="group" aria-label="Tuning tools"><button type="button" id="evoToFoc" aria-pressed="false">F.O.C. TESTER</button><button type="button" aria-pressed="true" disabled>SPINE SCALE</button></div><div class="sws962-actions"><button type="button" class="sws962-other" id="evoTryAnother" data-ja="別の矢で試す" data-en="Try another arrow">別の矢で試す</button><button type="button" class="tuning957-save" id="evoStudySave" data-ja="この矢を保存する" data-en="Save this arrow">この矢を保存する</button></div></div><p id="evoStudyStatus" role="status" hidden></p>
+<footer class="evo-footer"><span data-ja="※標準荷重：ピンを2.5mm押し込んだ時の350gf（SWS暫定基準）。" data-en="Reference: 350gf at 2.5mm pin travel (provisional SWS standard).">※標準荷重：ピンを2.5mm押し込んだ時の350gf（SWS暫定基準）。</span><br><span data-ja="※Beiter実測の目安：1回転＝1mm、1/4回転につき約20gf。" data-en="Beiter test approximation: 1 turn = 1mm, about 20gf per 1/4 turn.">※Beiter実測の目安：1回転＝1mm、1/4回転につき約20gf。</span><br>SWS TUNING LAB · Ver.4.962β<br><span data-ja="参考値・実射にてご確認ください。" data-en="Estimates only. Verify by shooting.">参考値・実射にてご確認ください。</span></footer>
 </section></div>
 <div id="swsFocDialog" class="reset-overlay evo-overlay" hidden><section class="reset-panel evo-panel foc-panel" role="dialog" aria-modal="true" aria-labelledby="focTitle">
 <header class="evo-head evo-nav"><svg class="evo-heading-icon foc-arrow" viewBox="0 0 100 56" aria-hidden="true" fill="currentColor"><path d="M9 18h80v2.5H9zM88 14l10 5.25-10 5.25zM12 18Q3 7 22 11L32 18ZM12 20.5Q3 31.5 22 27.5L32 20.5ZM62 23L49 44H75ZM44 47h36v2H44Z" fill="currentColor" stroke="none"/></svg><div class="evo-nav-title"><small>SWS TUNING LAB</small><h2 id="focTitle">F.O.C. TESTER</h2></div><button type="button" id="foc-soundBtn" class="foc-icon" aria-label="操作音 / Sound"></button><button hidden type="button" id="foc-themeBtn" class="foc-icon" aria-label="明暗切替 / Theme"></button><button type="button" id="focBack" class="evo-back" data-ja="戻る" data-en="Back">戻る</button></header>
@@ -1729,15 +1731,15 @@ html[data-sws-theme="SLATE"] .potential-end-list::after{background:#45647e}
 <div class="foc-results" aria-live="polite"><div class="foc-result"><small>SHAFT LENGTH</small><output id="foc-lengthOut"></output><span id="foc-inchOut"></span><div class="foc-nudges953"><button class="foc-nudge953" id="foc-lenMinus" type="button" aria-label="シャフトを短く / Decrease shaft length">−</button><button class="foc-nudge953" id="foc-lenPlus" type="button" aria-label="シャフトを長く / Increase shaft length">＋</button></div></div><div id="foc-focCard" class="foc-result"><small>F.O.C.</small><output id="foc-focOut"></output><span id="foc-zoneOut"></span></div><div class="foc-result"><small>POINT WEIGHT</small><output id="foc-pointOut"></output><span data-ja="ポイント重量" data-en="Point weight">ポイント重量</span><div class="foc-nudges953"><button class="foc-nudge953" id="foc-ptMinus" type="button" aria-label="ポイント10gr減 / Decrease point 10gr">−</button><button class="foc-nudge953" id="foc-ptPlus" type="button" aria-label="ポイント10gr増 / Increase point 10gr">＋</button></div></div></div>
 <div class="foc-foot"><span data-ja="推定総重量" data-en="Est. total">推定総重量</span> <b id="foc-massOut"></b><span id="foc-rangeOut"></span><button id="foc-reset" type="button">RESET</button></div>
 <div class="arrow955-context"><div id="foc-spineSummary" class="study952-context"></div></div><button type="button" id="focExpertOpen" class="foc-info arrow955-expert" data-ja="矢の情報をもっと詳しく入力" data-en="More arrow details">矢の情報をもっと詳しく入力</button>
-<details class="foc-info"><summary data-ja="計算条件・暫定参考範囲" data-en="Calculation and provisional ranges">計算条件・暫定参考範囲</summary><p data-ja="POINT OFFSET＝シャフト前端から先端の突出長。NOCK OFFSET＝ノック溝最深部からシャフト後端。ポイント重量は前方のインサート込み、PIN / BUSHINGは後方部品の重量です。" data-en="Point offset is shaft front to tip; nock offset is groove bottom to shaft rear. Point weight includes the front insert; pin/bushing is a separate rear component.">POINT OFFSET＝シャフト前端から先端の突出長。NOCK OFFSET＝ノック溝最深部からシャフト後端。ポイント重量は前方のインサート込み、PIN / BUSHINGは後方部品の重量です。</p><p data-ja="シャフトは均一な質量と仮定。基準長＝シャフト長＋ノックオフセット。各部品の重心は概算（ポイント突出部中央、ノックオフセット中央、ベインはシャフト後端から40mm、ピンは後端）。FOC＝100×(ノック溝からの推定重心距離÷基準長−0.5)。" data-en="Uniform shaft mass assumed. Reference length = shaft length + nock offset. Approximate component centers: midpoint of point projection and nock offset, vanes 40mm ahead of shaft rear, pin at shaft rear. FOC = 100 × (balance distance from nock groove / reference length − 0.5).">シャフトは均一な質量と仮定。基準長＝シャフト長＋ノックオフセット。各部品の重心は概算（ポイント突出部中央、ノックオフセット中央、ベインはシャフト後端から40mm、ピンは後端）。FOC＝100×(ノック溝からの推定重心距離÷基準長−0.5)。</p><p data-ja="OUTD 10–15%、IND 7–15%はSWS暫定参考範囲。メーカー基準ではありません。実測・実射でご確認ください。" data-en="OUTD 10–15%, IND 7–15% are provisional SWS ranges, not manufacturer standards. Verify by measurement and shooting.">OUTD 10–15%、IND 7–15%はSWS暫定参考範囲。メーカー基準ではありません。実測・実射でご確認ください。</p></details><div class="tuning957-footer"><div class="tuning957-tabs" role="group" aria-label="Tuning tools"><button type="button" aria-pressed="true" disabled>F.O.C. TESTER</button><button type="button" id="focToScale" aria-pressed="false">SPINE SCALE</button></div><button type="button" class="tuning957-save" id="focStudySave" data-ja="矢の情報を保存する" data-en="Save arrow information">矢の情報を保存する</button></div><p id="foc-studyStatus" role="status" hidden></p>
-<footer class="evo-footer">SWS TUNING LAB · Ver.4.961β</footer></section></div><div id="swsEvoInfoDialog" class="reset-overlay evo-overlay" hidden><section class="reset-panel evo-panel evo-info-panel" role="dialog" aria-modal="true" aria-labelledby="evoInfoTitle"><header class="evo-head evo-nav"><svg class="evo-heading-icon evo-arrow-icon" viewBox="0 0 72 72" aria-hidden="true"><g transform="rotate(38 36 36)" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><path d="M34.5 10H37.5V64Q36 70 34.5 64Z" fill="currentColor" stroke-width=".7"/><path d="M34.5 10V4H37.5V10" fill="none" stroke-width="1.5"/><path d="M34.5 13C21 9 24 24 34.5 32Z M37.5 13C51 9 48 24 37.5 32Z" fill="currentColor" stroke-width=".8"/></g></svg><div class="evo-nav-title"><h2 id="evoInfoTitle">SPINE SCALE</h2></div><button type="button" id="evoInfoBack" class="evo-back" aria-label="戻る / Back"><span data-ja="戻る" data-en="Back">戻る</span></button></header><div id="evoInfoText"></div><button type="button" id="evoReset">RESET</button><button type="button" id="evoCommon" data-ja="共通基準に戻す" data-en="Restore common reference">共通基準に戻す</button></section></div>
+<details class="foc-info"><summary data-ja="計算条件・暫定参考範囲" data-en="Calculation and provisional ranges">計算条件・暫定参考範囲</summary><p data-ja="POINT OFFSET＝シャフト前端から先端の突出長。NOCK OFFSET＝ノック溝最深部からシャフト後端。ポイント重量は前方のインサート込み、PIN / BUSHINGは後方部品の重量です。" data-en="Point offset is shaft front to tip; nock offset is groove bottom to shaft rear. Point weight includes the front insert; pin/bushing is a separate rear component.">POINT OFFSET＝シャフト前端から先端の突出長。NOCK OFFSET＝ノック溝最深部からシャフト後端。ポイント重量は前方のインサート込み、PIN / BUSHINGは後方部品の重量です。</p><p data-ja="シャフトは均一な質量と仮定。基準長＝シャフト長＋ノックオフセット。各部品の重心は概算（ポイント突出部中央、ノックオフセット中央、ベインはシャフト後端から40mm、ピンは後端）。FOC＝100×(ノック溝からの推定重心距離÷基準長−0.5)。" data-en="Uniform shaft mass assumed. Reference length = shaft length + nock offset. Approximate component centers: midpoint of point projection and nock offset, vanes 40mm ahead of shaft rear, pin at shaft rear. FOC = 100 × (balance distance from nock groove / reference length − 0.5).">シャフトは均一な質量と仮定。基準長＝シャフト長＋ノックオフセット。各部品の重心は概算（ポイント突出部中央、ノックオフセット中央、ベインはシャフト後端から40mm、ピンは後端）。FOC＝100×(ノック溝からの推定重心距離÷基準長−0.5)。</p><p data-ja="OUTD 10–15%、IND 7–15%はSWS暫定参考範囲。メーカー基準ではありません。実測・実射でご確認ください。" data-en="OUTD 10–15%, IND 7–15% are provisional SWS ranges, not manufacturer standards. Verify by measurement and shooting.">OUTD 10–15%、IND 7–15%はSWS暫定参考範囲。メーカー基準ではありません。実測・実射でご確認ください。</p></details><div class="tuning957-footer"><div class="tuning957-tabs" role="group" aria-label="Tuning tools"><button type="button" aria-pressed="true" disabled>F.O.C. TESTER</button><button type="button" id="focToScale" aria-pressed="false">SPINE SCALE</button></div><div class="sws962-actions"><button type="button" class="sws962-other" id="focTryAnother" data-ja="別の矢で試す" data-en="Try another arrow">別の矢で試す</button><button type="button" class="tuning957-save" id="focStudySave" data-ja="この矢を保存する" data-en="Save this arrow">この矢を保存する</button></div></div><p id="foc-studyStatus" role="status" hidden></p>
+<footer class="evo-footer">SWS TUNING LAB · Ver.4.962β</footer></section></div><div id="swsEvoInfoDialog" class="reset-overlay evo-overlay" hidden><section class="reset-panel evo-panel evo-info-panel" role="dialog" aria-modal="true" aria-labelledby="evoInfoTitle"><header class="evo-head evo-nav"><svg class="evo-heading-icon evo-arrow-icon" viewBox="0 0 72 72" aria-hidden="true"><g transform="rotate(38 36 36)" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round"><path d="M34.5 10H37.5V64Q36 70 34.5 64Z" fill="currentColor" stroke-width=".7"/><path d="M34.5 10V4H37.5V10" fill="none" stroke-width="1.5"/><path d="M34.5 13C21 9 24 24 34.5 32Z M37.5 13C51 9 48 24 37.5 32Z" fill="currentColor" stroke-width=".8"/></g></svg><div class="evo-nav-title"><h2 id="evoInfoTitle">SPINE SCALE</h2></div><button type="button" id="evoInfoBack" class="evo-back" aria-label="戻る / Back"><span data-ja="戻る" data-en="Back">戻る</span></button></header><div id="evoInfoText"></div><button type="button" id="evoReset">RESET</button><button type="button" id="evoCommon" data-ja="共通基準に戻す" data-en="Restore common reference">共通基準に戻す</button></section></div>
 <div id="focExpertSheet" class="reset-overlay evo-overlay arrow955-sheet" hidden><section class="reset-panel evo-panel" role="dialog" aria-modal="true" aria-labelledby="focExpertTitle"><header class="evo-head evo-nav"><h2 id="focExpertTitle" data-ja="もっと詳しく入力" data-en="More details">もっと詳しく入力</h2><button id="focExpertClose" class="evo-back" type="button" data-ja="戻る" data-en="Back">戻る</button></header><div id="focExpertColor" class="arrow955-diagram-button"><svg class="arrow954-diagram" viewBox="-17 0 354 68" role="img" aria-label="矢の構成 / Arrow components"><text x="12" y="10" text-anchor="middle" data-ja="ノック" data-en="NOCK">ノック</text><text x="64" y="10" text-anchor="middle" data-ja="④ ベイン" data-en="④ VANE">④ ベイン</text><text x="171" y="10" text-anchor="middle" data-ja="GPI（シャフト質量）" data-en="GPI (SHAFT MASS)">GPI（シャフト質量）</text><text x="300" y="10" text-anchor="middle" data-ja="ポイント" data-en="POINT">ポイント</text><path d="M23 32H279V38H23Z" fill="#8b9290" stroke="currentColor" stroke-width=".6"/><path d="M23 32H8L3 34V36L8 38H23V32ZM3 34H10V36H3" data-arrow-part="0" fill="#c3a779" stroke="currentColor" stroke-width=".65" stroke-linejoin="round"/><path d="M279 32H305L319 35L305 38H279Z" fill="#abb3b1" stroke="currentColor" stroke-width=".65"/><path data-arrow-part="1" d="M31 32L31 21Q34 18 40 20L75 32Z" fill="#c3a779" stroke="currentColor" stroke-width=".6" stroke-linejoin="round"/><path data-arrow-part="2" d="M31 38L31 45Q34 48 40 46L75 38Z" fill="#c3a779" stroke="currentColor" stroke-width=".6" stroke-linejoin="round"/><path d="M12 13V30M64 13V24M171 13V30M300 13V30M10 45V53H23V45M23 45V53H279V45M279 45V53H319V45" fill="none" stroke="currentColor" stroke-width=".65" opacity=".8"/><text x="17" y="64" text-anchor="middle" data-ja="② オフセット" data-en="② OFFSET">② オフセット</text><text x="151" y="64" text-anchor="middle" data-ja="① シャフト長" data-en="① SHAFT LENGTH">① シャフト長</text><text x="299" y="64" text-anchor="middle" data-ja="③ オフセット" data-en="③ OFFSET">③ オフセット</text></svg></div><div class="eq956-colorline"><small id="focExpertArrowName" style="flex:1"></small></div><div class="foc-component-grid">
 <label><span data-ja="② ノックオフセット" data-en="NOCK OFFSET">② ノックオフセット</span> <span>mm</span><input id="foc-part-nockOffset" type="number" min="0" max="40" step="any" inputmode="decimal"></label>
 <label><span data-ja="ノック重量" data-en="NOCK WEIGHT">ノック重量</span> <span>gr</span><input id="foc-part-nockWeight" type="number" min="0" max="40" step="any" inputmode="decimal"></label>
 <label><span data-ja="インサートピン重量" data-en="PIN / BUSHING">インサートピン重量</span> <span>gr</span><input id="foc-part-pinWeight" type="number" min="0" max="50" step="any" inputmode="decimal"></label>
 <label><span data-ja="③ ポイントオフセット" data-en="POINT OFFSET">③ ポイントオフセット</span> <span>mm</span><input id="foc-part-pointOffset" type="number" min="0" max="100" step="any" inputmode="decimal"></label>
 <label><span data-ja="④ ベイン重量" data-en="VANE WEIGHT">④ ベイン重量</span> <span>gr / pcs</span><input id="foc-part-vaneWeight" type="number" min="0" max="30" step="any" inputmode="decimal"></label>
-<label><span data-ja="ベイン枚数" data-en="VANE COUNT">ベイン枚数</span> <span>pcs</span><input id="foc-part-vaneCount" type="number" min="0" max="6" step="1" inputmode="numeric"></label></div><small class="eq961-defaultnote" data-ja="空欄は既定値で概算" data-en="Blank fields use defaults">空欄は既定値で概算</small><button id="foc-partsReset" type="button" data-ja="部品を初期値に戻す" data-en="Restore component defaults">部品を初期値に戻す</button></section></div><div id="arrowColorSheet" class="reset-overlay evo-overlay arrow955-sheet" hidden><section class="reset-panel evo-panel" role="dialog" aria-modal="true" aria-labelledby="arrowColorTitle"><header class="evo-head evo-nav"><h2 id="arrowColorTitle">ARROW COLOR</h2><button id="arrowColorClose" class="evo-back" type="button" data-ja="戻る" data-en="Back">戻る</button></header><div id="arrowColorPreview"></div><div id="arrowColorParts" class="arrow955-parts"></div><div id="arrowColorPalette" class="arrow955-palette"></div><div class="arrow955-color-actions"><button id="arrowColorSame" type="button" data-ja="ベイン同色" data-en="Same vane color">ベイン同色</button><button id="arrowColorReset" type="button">RESET</button></div></section></div><div id="eq956Dialog" class="reset-overlay evo-overlay" hidden><section class="reset-panel evo-panel eq956-panel" role="dialog" aria-modal="true" aria-labelledby="eq956Title">
+<label><span data-ja="ベイン枚数" data-en="VANE COUNT">ベイン枚数</span> <span>pcs</span><input id="foc-part-vaneCount" type="number" min="0" max="6" step="1" inputmode="numeric"></label></div><small class="eq961-defaultnote" data-ja="空欄は既定値で概算" data-en="Blank fields use defaults">空欄は既定値で概算</small><button id="foc-partsReset" type="button" data-ja="部品を初期値に戻す" data-en="Restore component defaults">部品を初期値に戻す</button><button type="button" id="focExpertSave" data-ja="保存" data-en="Save">保存</button></section></div><div id="arrowColorSheet" class="reset-overlay evo-overlay arrow955-sheet" hidden><section class="reset-panel evo-panel" role="dialog" aria-modal="true" aria-labelledby="arrowColorTitle"><header class="evo-head evo-nav"><h2 id="arrowColorTitle">ARROW COLOR</h2><button id="arrowColorClose" class="evo-back" type="button" data-ja="戻る" data-en="Back">戻る</button></header><div id="arrowColorPreview"></div><div id="arrowColorParts" class="arrow955-parts"></div><div id="arrowColorPalette" class="arrow955-palette"></div><div class="arrow955-color-actions"><button id="arrowColorSame" type="button" data-ja="ベイン同色" data-en="Same vane color">ベイン同色</button><button id="arrowColorReset" type="button">RESET</button></div></section></div><div id="eq956Dialog" class="reset-overlay evo-overlay" hidden><section class="reset-panel evo-panel eq956-panel" role="dialog" aria-modal="true" aria-labelledby="eq956Title">
 <header class="evo-head evo-nav"><div class="evo-nav-title"><small>TOOL BOX</small><h2 id="eq956Title">ARROW CASE</h2></div><button id="eq956Close" type="button" class="evo-back" data-ja="戻る" data-en="Back">戻る</button></header>
 <div id="eq956List"></div><div id="eq956Detail" hidden></div><div id="eq961Footer" hidden></div><p id="eq956Status" role="status" hidden></p>
 </section></div>
@@ -3163,7 +3165,7 @@ function swsTrendProgress(d,goal){
 // SWS backup PDF v1: the visible cover and a standard embedded JSON file.
 // The payload is intentionally stored without compression to allow local, dependency-free restoring.
 const swsSettingBows=['RC','CP','BB'];
-// 4.961: retire MY SETTING. Never migrate the retired settings or erase other keys.
+// 4.962: retire MY SETTING. Never migrate the retired settings or erase other keys.
 try{for(const k of ['sws-my-setting-v1','sws-my-setting-serial-v2','sws-my-setting-last-bow','sws-my-setting-last-id-v1'])localStorage.removeItem(k)}catch(_){}
 function swsSettingId(){return globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+'-'+Math.random().toString(36).slice(2)+'-'+Math.random().toString(36).slice(2)}
 const swsSettingPartSpecs={pointOffset:[20,0,100],nockOffset:[10,0,40],nockWeight:[7,0,40],vaneWeight:[2,0,30],vaneCount:[3,0,6],pinWeight:[0,0,50]};
@@ -3229,10 +3231,10 @@ function swsSight960Clean(p){
  const rows=p.rows.map(r=>{
   if(!r||typeof r.distance!=='string'||typeof r.value!=='string')throw Error('Invalid sight row');
   let value=r.value.slice(0,80);
-  if(p.bow==='BB'&&p.crawlUnit!=='mm'&&value.trim()){const q=value.trim().match(/^([+-]?(?:\d+(?:\.\d*)?|\.\d+))\s*(?:cm)?$/i);value=q?String(Number((Number(q[1])*10).toFixed(6))):(/mm$/i.test(value)?value:value+' [旧cm]')}
+  if((p.recordType==='crawl'||(!p.recordType&&p.bow==='BB'))&&p.crawlUnit!=='mm'&&value.trim()){const q=value.trim().match(/^([+-]?(?:\d+(?:\.\d*)?|\.\d+))\s*(?:cm)?$/i);value=q?String(Number((Number(q[1])*10).toFixed(6))):(/mm$/i.test(value)?value:value+' [旧cm]')}
   return {distance:r.distance.slice(0,24),value};
  });
- return {id:p.id,updatedAt:Number.isFinite(p.updatedAt)?p.updatedAt:0,name:st('name'),handleMaker:st('handleMaker'),handle:st('handle'),color:swsSight960Colors.includes(p.color)?p.color:'#829987',bow:['RC','CP','BB'].includes(p.bow)?p.bow:'RC',mode:['OUTD','IND','FIELD'].includes(p.mode)?p.mode:'OUTD',arrowId:st('arrowId',250),arrowName:st('arrowName'),weight:st('weight',24),sightMaker:st('sightMaker'),sightModel:st('sightModel'),extension:st('extension',24),extensionUnit:p.extensionUnit==='inch'?'inch':'mm',crawlUnit:'mm',rows,memo:st('memo',4000)};
+ return {id:p.id,updatedAt:Number.isFinite(p.updatedAt)?p.updatedAt:0,name:st('name'),handleMaker:st('handleMaker'),handle:st('handle'),limbMaker:st('limbMaker'),limbModel:st('limbModel'),recordType:p.recordType==='crawl'||p.recordType==='sight'?p.recordType:p.bow==='BB'?'crawl':'sight',color:swsSight960Colors.includes(p.color)?p.color:'#829987',bow:['RC','CP','BB'].includes(p.bow)?p.bow:'RC',mode:['OUTD','IND','FIELD'].includes(p.mode)?p.mode:'OUTD',arrowId:st('arrowId',250),arrowName:st('arrowName'),weight:st('weight',24),sightMaker:st('sightMaker'),sightModel:st('sightModel'),extension:st('extension',24),extensionUnit:p.extensionUnit==='inch'?'inch':'mm',crawlUnit:'mm',rows,memo:st('memo',4000)};
 }
 function swsSight960Merge(groups){
  const map=new Map();
@@ -3485,7 +3487,7 @@ $('dateSettingsDialog').addEventListener('keydown',e=>{
  else if(/^\d$/.test(e.key)||e.key==='Backspace'||e.key==='Delete'){e.preventDefault();swsNumericKey(e.key==='Backspace'?'⌫':e.key==='Delete'?'C':e.key)}
 });
 
-let memoRecord=null;function openMemo(h=null){if(!h&&!roundStarted)return;memoRecord=h;$('memoRecordNo').textContent=recordLabel(h?h.recordNo:$('recordNo').value);for(const [a,b] of [['memoDraft','practiceMemo'],['siteDraft','memoSite'],['windDraft','memoWind']])$(a).value=h?(h[b]||''):$(b).value;$('memoDialog').hidden=false}$('memoOpen').onclick=()=>{if(roundStarted)openMemo()};$('memoCancel').onclick=()=>{$('memoDialog').hidden=true};$('memoOK').onclick=()=>{const data=Object.fromEntries([['practiceMemo','memoDraft'],['memoSite','siteDraft'],['memoWind','windDraft']].map(([a,b])=>[a,$(b).value]));if(memoRecord){const old={...memoRecord},linked=history.indexOf(memoRecord)===resumeIndex,previous=Object.fromEntries(Object.keys(data).map(k=>[k,$(k).value]));Object.assign(memoRecord,data);if(linked)for(const [k,v] of Object.entries(data))$(k).value=v;try{localStorage.setItem(key,JSON.stringify({shots,history,pending,resumeIndex,resumeDate,roundStarted,...Object.fromEntries(fields.map(k=>[k,$(k).value]))}))}catch(e){Object.assign(memoRecord,old);if(linked)for(const [k,v] of Object.entries(previous))$(k).value=v;alert('保存できませんでした');return}markLast(memoRecord);renderHistory();showRecord(memoRecord)}else{for(const [k,v] of Object.entries(data))$(k).value=v;persist()}$('memoDialog').hidden=true};const appVersion='4.961';const updateCacheId='sws-score-dev-'+appVersion;let availableVersion=null,checking=false,updateNonce=0;const updateURL=()=>{const u=new URL('index.html',location.href);u.searchParams.set('_sws',updateCacheId+'-'+Date.now()+'-'+(++updateNonce));return u};
+let memoRecord=null;function openMemo(h=null){if(!h&&!roundStarted)return;memoRecord=h;$('memoRecordNo').textContent=recordLabel(h?h.recordNo:$('recordNo').value);for(const [a,b] of [['memoDraft','practiceMemo'],['siteDraft','memoSite'],['windDraft','memoWind']])$(a).value=h?(h[b]||''):$(b).value;$('memoDialog').hidden=false}$('memoOpen').onclick=()=>{if(roundStarted)openMemo()};$('memoCancel').onclick=()=>{$('memoDialog').hidden=true};$('memoOK').onclick=()=>{const data=Object.fromEntries([['practiceMemo','memoDraft'],['memoSite','siteDraft'],['memoWind','windDraft']].map(([a,b])=>[a,$(b).value]));if(memoRecord){const old={...memoRecord},linked=history.indexOf(memoRecord)===resumeIndex,previous=Object.fromEntries(Object.keys(data).map(k=>[k,$(k).value]));Object.assign(memoRecord,data);if(linked)for(const [k,v] of Object.entries(data))$(k).value=v;try{localStorage.setItem(key,JSON.stringify({shots,history,pending,resumeIndex,resumeDate,roundStarted,...Object.fromEntries(fields.map(k=>[k,$(k).value]))}))}catch(e){Object.assign(memoRecord,old);if(linked)for(const [k,v] of Object.entries(previous))$(k).value=v;alert('保存できませんでした');return}markLast(memoRecord);renderHistory();showRecord(memoRecord)}else{for(const [k,v] of Object.entries(data))$(k).value=v;persist()}$('memoDialog').hidden=true};const appVersion='4.962';const updateCacheId='sws-score-dev-'+appVersion;let availableVersion=null,checking=false,updateNonce=0;const updateURL=()=>{const u=new URL('index.html',location.href);u.searchParams.set('_sws',updateCacheId+'-'+Date.now()+'-'+(++updateNonce));return u};
 // This build does not install a Service Worker or an offline cache.
 // If a previous deployment registered a worker for this exact directory, request its update.
 // Do not unregister workers, clear CacheStorage, or touch application/authentication storage.
@@ -5081,6 +5083,53 @@ function sws960RollClose(root,done){
  panel?.addEventListener('animationend',onEnd);root.classList.add('sws960-closing');timer=setTimeout(finish,470);
 }
 </script>
+<script id="sws962Shared">// Shared save state: a saved badge is based on the actual persisted record, not the last button press.
+let sws962CacheRaw, sws962CacheArrows=new Map();
+function sws962ArrowSignature(a){
+ const q=swsEquipmentClean('arrow',{...a,id:a.id||'draft'});
+ const num=x=>String(x).trim()!==''&&Number.isFinite(Number(x))?Number(x):String(x).trim();
+ const mm=swsEquipmentMm(q.length,q.unit);
+ return JSON.stringify([q.name.trim(),q.brand,q.model,num(q.spine),mm===null?q.length:Number(mm.toFixed(5)),q.unit,num(q.gpi),num(q.pointWeight),q.pointLength,num(q.pounds),q.parts,[...q.partMissing].sort(),q.colors,q.mode,q.memo]);
+}
+function sws962ArrowSaved(a){
+ if(!a?.id)return false;
+ try{
+  const raw=localStorage.getItem(swsEquipmentKey);
+  if(raw!==sws962CacheRaw){sws962CacheArrows=new Map(swsEquipmentRead().arrows.map(x=>[x.id,sws962ArrowSignature(x)]));sws962CacheRaw=localStorage.getItem(swsEquipmentKey)}
+  return sws962CacheArrows.get(a.id)===sws962ArrowSignature(a);
+ }catch(_){return false}
+}
+function sws962CommitArrow(a){
+ const data=swsEquipmentRead();
+ const item=swsEquipmentClean('arrow',{...a,id:a.id||swsSettingId(),name:a.name.trim(),updatedAt:Date.now()});
+ if(!item.name)throw Error('Arrow name required');
+ const i=data.arrows.findIndex(x=>x.id===item.id);
+ if(i<0)data.arrows.push(item);else data.arrows[i]=item;
+ swsEquipmentWrite(data);return item;
+}
+function sws962PaintSave(b,saved,ja='保存',en='Save'){
+ if(!b)return;
+ const j=saved?'保存済み':ja,e=saved?'Saved':en,label=document.documentElement.lang==='en'?e:j;
+ if(b.textContent!==label)b.textContent=label;
+ b.dataset.saved=String(!!saved);b.dataset.ja=j;b.dataset.en=e;b.dataset.icon959='save';
+ b.setAttribute('aria-label',(saved?'✓ ':'')+label);
+}
+function sws962AskSwitch(host,onSave,onDiscard){
+ const t=(j,e)=>document.documentElement.lang==='en'?e:j;
+ const box=document.createElement('div');box.className='sws962-switch-confirm';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');
+ const panel=document.createElement('div'),title=document.createElement('strong'),desc=document.createElement('p'),actions=document.createElement('div');
+ title.textContent=t('現在の矢に未保存の変更があります','Current arrow has unsaved changes');
+ desc.textContent=t('別の矢に切り替える前にどうしますか？','Before switching arrows, choose what to do.');
+ actions.className='sws962-confirm-actions';
+ const prev=document.activeElement,under=host.querySelector('.evo-panel');if(under)under.inert=true;
+ const close=()=>{host.removeChild(box);if(under)under.inert=false;prev?.focus({preventScroll:true})};
+ for(const [label,fn] of [[t('保存して切替','Save and switch'),()=>{if(onSave()){close();onDiscard()}}],[t('保存せず切替','Switch without saving'),()=>{close();onDiscard()}],[t('キャンセル','Cancel'),close]]){
+  const b=document.createElement('button');b.type='button';b.textContent=label;b.onclick=fn;actions.append(b);
+ }
+ panel.append(title,desc,actions);box.append(panel);host.append(box);actions.children[0].focus({preventScroll:true});
+ return box;
+}
+</script>
 <script id="sws491EvoScript">
 (()=>{
 'use strict';
@@ -5105,9 +5154,9 @@ const zones=[
 ];
 const valid=a=>Array.isArray(a)&&a.length===5&&a.every((v,i)=>typeof v==='number'&&Number.isFinite(v)&&v>=fields[i].min-1e-6&&v<=fields[i].max+1e-6);
 let v=[...common],base=[...common],unit='inch',personal=false,opener=null,previous=null,caseReturn=null,sourceName='',sourceMeta=null,syncing=false;
-try{const d=JSON.parse(localStorage.getItem(key));if(d&&valid(d.v)){v=d.v;if(d.personal&&valid(d.base)){base=d.base;personal=true}if(d.unit==='mm')unit='mm';if(d.sourceMeta&&typeof d.sourceMeta==='object')sourceMeta={...d.sourceMeta,id:''}}else{const q=JSON.parse(localStorage.getItem('sws-foc-cross-snap-v1')||'null');if(q){if(Number.isFinite(q.length)&&q.length>=600&&q.length<=34*25.4)v[1]=q.length/25.4;if(Number.isFinite(q.point)&&q.point>=20&&q.point<=200)v[2]=q.point;if(q.unit==='mm')unit='mm'}}}catch(_){}
+try{const d=JSON.parse(localStorage.getItem(key));if(d&&valid(d.v)){v=d.v;if(d.personal&&valid(d.base)){base=d.base;personal=true}if(d.unit==='mm')unit='mm';if(d.sourceMeta&&typeof d.sourceMeta==='object')sourceMeta={...d.sourceMeta,id:typeof d.sourceMeta.id==='string'?d.sourceMeta.id:''}}else{const q=JSON.parse(localStorage.getItem('sws-foc-cross-snap-v1')||'null');if(q){if(Number.isFinite(q.length)&&q.length>=600&&q.length<=34*25.4)v[1]=q.length/25.4;if(Number.isFinite(q.point)&&q.point>=20&&q.point<=200)v[2]=q.point;if(q.unit==='mm')unit='mm'}}}catch(_){}
 let dirtySave=false,saveTimer=0;
- function saveNow(){if(saveTimer)clearTimeout(saveTimer);saveTimer=0;if(!dirtySave)return true;try{localStorage.setItem(key,JSON.stringify({v,base,unit,personal,sourceMeta:sourceMeta?{...sourceMeta,id:''}:null}));dirtySave=false;return true}catch(_){return false}}
+ function saveNow(){if(saveTimer)clearTimeout(saveTimer);saveTimer=0;if(!dirtySave)return true;try{localStorage.setItem(key,JSON.stringify({v,base,unit,personal,sourceMeta:sourceMeta?{...sourceMeta}:null}));dirtySave=false;return true}catch(_){return false}}
  function save(){dirtySave=true;if(saveTimer)clearTimeout(saveTimer);saveTimer=setTimeout(saveNow,300)}
  window.addEventListener('pagehide',saveNow);
  document.addEventListener('visibilitychange',()=>{if(document.hidden)saveNow()});
@@ -5137,11 +5186,11 @@ const displayValue=(i,x)=>fields[i].length&&unit==='mm'?(Math.round(x*254)/10).t
   const f=fields[i],row=document.createElement('div');row.className='evo-control';
   row.innerHTML='<div class="evo-control-head"><label for="evoNumber'+i+'">'+f.name+'</label><input id="evoNumber'+i+'" class="evo-number" type="text" inputmode="decimal" enterkeyhint="done" autocomplete="off" autocapitalize="none" spellcheck="false"><span class="evo-unit"></span></div><div class="evo-bar-row"><button type="button" class="evo-nudge evo-minus">−</button><div class="evo-bar"><div class="evo-fill"></div><span class="evo-bar-label evo-min"></span><span class="evo-bar-label evo-max"></span><input id="evoRange'+i+'" type="range" step="any"></div><button type="button" class="evo-nudge evo-plus">＋</button></div>';
   el('evoInputs').append(row);const input=el('evoNumber'+i),range=el('evoRange'+i),minus=row.querySelector('.evo-minus'),plus=row.querySelector('.evo-plus');input.inputMode=f.length?'decimal':'numeric';
-  if(i===4){row.classList.add('draw957-profile');row.querySelector('.evo-bar-row').hidden=true;input.readOnly=true;const edit=document.createElement('button');edit.type='button';edit.className='draw957-edit';edit.innerHTML='<span data-ja="変更" data-en="Edit">変更</span>';edit.setAttribute('aria-label','DRAW LENGTH');edit.onclick=()=>{input.readOnly=false;input.focus();input.select()};row.querySelector('.evo-control-head').append(edit);el('evoInputs').prepend(row)}
+  if(i===4){row.classList.add('draw957-profile');row.querySelector('.evo-bar-row').hidden=true;input.readOnly=true;const edit=document.createElement('button');edit.type='button';edit.className='draw957-edit';edit.innerHTML='<span data-ja="変更" data-en="Edit">変更</span>';edit.setAttribute('aria-label','DRAW LENGTH');edit.onpointerdown=e=>{if(editing===4)e.preventDefault()};edit.onclick=()=>{input.readOnly=false;editing=4;if(document.activeElement!==input)input.focus();input.select()};row.querySelector('.evo-control-head').append(edit);el('evoInputs').prepend(row)}
   controls.push({input,range,minus,plus,fill:row.querySelector('.evo-fill'),lo:row.querySelector('.evo-min'),hi:row.querySelector('.evo-max'),unitNode:row.querySelector('.evo-unit')});
   input.addEventListener('focus',()=>{if(input.readOnly)return;editing=i;input.select()});
-  input.addEventListener('input',()=>{const x=parse(i,input.value);if(x===null){attr(input,'aria-invalid','true');return}input.removeAttribute('aria-invalid');change(i,x)});
-  input.addEventListener('blur',()=>{if(i===4)input.readOnly=true;editing=-1;input.removeAttribute('aria-invalid');input.value=displayValue(i,v[i]);flush();saveNow()});
+  input.addEventListener('input',()=>{const x=parse(i,input.value);if(x===null){attr(input,'aria-invalid','true');updateContext();return}input.removeAttribute('aria-invalid');change(i,x);updateContext()});
+  input.addEventListener('blur',()=>{if(i===4)input.readOnly=true;if(editing===i)editing=-1;input.removeAttribute('aria-invalid');input.value=displayValue(i,v[i]);flush();updateContext();saveNow()});
   input.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();input.blur()}});
   const bar=row.querySelector('.evo-bar');let pointerId=null,barRect=null;
   const dragAt=e=>{const l=limits(i),r=barRect||bar.getBoundingClientRect();if(!r.width)return;const next=snap(i,l.min+clamp((e.clientX-r.left)/r.width,0,1)*(l.max-l.min));range.value=next;change(i,fromDisplay(i,next))};
@@ -5228,7 +5277,7 @@ function showInfo(){
  function round(x,d=6){return Number(x.toFixed(d))}
  function updateContext(){
   const api=window.swsFocDraft,fs=el('evoFocSummary'),ss=el('foc-spineSummary');
-  if(api&&fs){const q=api.get(),est=api.estimate({...q,length:v[1]*25.4,point:v[2]});fs.textContent='FOC '+est.foc.toFixed(1)+'% · '+est.total.toFixed(1)+' gr · GPI '+q.gpi}
+  if(api){const invalid=controls.some((c,i)=>i!==4&&c.input.getAttribute('aria-invalid')==='true')||(!el('focExpertSheet').hidden&&Array.from(el('focExpertSheet').querySelectorAll('input')).some(e=>e.getAttribute('aria-invalid')==='true'));const saved=!invalid&&sws962ArrowSaved(arrowDraft());sws962PaintSave(el('evoStudySave'),saved,'この矢を保存する','Save this arrow');sws962PaintSave(el('focStudySave'),saved,'この矢を保存する','Save this arrow');sws962PaintSave(el('focExpertSave'),saved);}
   if(ss)ss.textContent='SP '+displayValue(0,v[0])+' · '+displayValue(3,v[3])+' lb · DL '+displayValue(4,v[4])+' '+unit;
  }
  window.swsTuningUpdateContext=updateContext;
@@ -5250,7 +5299,7 @@ function showInfo(){
   setTimeout(finish,650);
  }
  el('evoToFoc').onclick=()=>go('scale','foc');el('focToScale').onclick=()=>go('foc','scale');
- function arrowDraft(){const q=foc().get(),meta=sourceMeta||{};return {...meta,id:meta.id||'',name:q.arrowName,brand:meta.brand||'',model:meta.model||'',spine:String(v[0]),length:String(round(unit==='inch'?v[1]:v[1]*25.4,unit==='inch'?9:6)),unit,gpi:String(q.gpi),pointWeight:String(q.point),pointLength:meta.pointLength||'',pounds:String(v[3]),parts:q.parts,partMissing:q.partMissing,colors:q.colors,mode:q.mode,memo:meta.memo||'',legacy:{v:[...v],base:[...base],unit,personal}}}
+ function arrowDraft(){const q=foc().get(),meta=sourceMeta||{};return {...meta,id:meta.id||'',name:q.arrowName,brand:meta.brand||'',model:meta.model||'',spine:String(v[0]),length:String(round(unit==='inch'?v[1]:v[1]*25.4,unit==='inch'?9:6)),unit,gpi:String(q.gpi),pointWeight:String(v[2]),pointLength:meta.pointLength||'',pounds:String(v[3]),parts:q.parts,partMissing:q.partMissing,colors:q.colors,mode:q.mode,memo:meta.memo||'',legacy:{v:[...v],base:[...base],unit,personal}}}
  function applyArrow(a){
   const errors=sws961CalcErrors(a);if(Object.keys(errors).length)return false;
   const l=swsEquipmentMm(a.length,a.unit);sourceName=a.name;sourceMeta={id:a.id||'',name:a.name,brand:a.brand,model:a.model,pointLength:a.pointLength,memo:a.memo};
@@ -5258,8 +5307,32 @@ function showInfo(){
   syncing=true;try{foc().set({length:l,point:Number(a.pointWeight),gpi:Number(a.gpi),unit,parts:a.parts,partMissing:a.partMissing,colors:a.colors,arrowName:a.name,mode:a.mode||'outd'})}finally{syncing=false}
   render();save();saveNow();return true;
  }
+ function saveCurrent(){
+  let a=arrowDraft();
+  if(Object.keys(sws961CalcErrors(a)).length){alert(t('矢の入力範囲を確認してください。','Check the arrow input ranges.'));return false}
+  if(!a.name.trim()){const name=window.prompt(t('矢の名前を入力してください。','Enter the arrow name.'),a.name);if(name===null||!name.trim())return false;a={...a,name:name.trim().slice(0,120)}}
+  try{const item=sws962CommitArrow(a);applyArrow(item);updateContext();return true}
+  catch(e){console.error(e);alert(t('保存できませんでした。元のデータは保持されています。','Save failed. Existing data is retained.'));return false}
+ }
+ window.swsTuningExpertSave=()=>{focToScale();return saveCurrent()};
+ function tryAnother(from){
+  if(sliding||!el('eq956Dialog').hidden)return;
+  if(from==='scale')scaleToFoc();else focToScale();
+  window.swsEquipmentOpen('arrow',()=>openTool(from),item=>{
+   if(!applyArrow(item)){openTool(from);return}
+   caseReturn=null;openTool(from)
+  },arrowDraft().id,{
+   before:(item,proceed,fromDetail)=>{
+    const a=arrowDraft();
+    // Choosing the same saved record also requires confirmation if the draft changed.
+    if(sws962ArrowSaved(a)){proceed();return}
+    sws962AskSwitch(el('eq956Dialog'),()=>{const ok=saveCurrent();if(ok&&!fromDetail&&item.id&&item.id===arrowDraft().id)Object.assign(item,arrowDraft());return ok},proceed)
+   }
+  });
+ }
+ el('evoTryAnother').onclick=()=>tryAnother('scale');el('focTryAnother').onclick=()=>tryAnother('foc');
  function saveArrow(from){if(sliding||!el('eq956Dialog').hidden)return;if(from==='scale')scaleToFoc();else focToScale();
-  window.swsEquipmentEditArrow(arrowDraft(),(saved,a,target)=>{if(a)applyArrow(a);openTool(target||from);if(saved){const msg=el((target||from)==='scale'?'evoStudyStatus':'foc-studyStatus');msg.hidden=false;msg.textContent=t('ARROW CASEに保存しました。','Saved to ARROW CASE.')}},()=>{caseReturn=null;switchPage(null);window.swsEquipmentOpen('arrow',()=>switchPage('swsToolBoxDialog'))});
+  window.swsEquipmentEditArrow(arrowDraft(),(saved,a,target)=>{if(a)applyArrow(a);openTool(target||from);updateContext()},()=>{caseReturn=null;switchPage(null);window.swsEquipmentOpen('arrow',()=>switchPage('swsToolBoxDialog'))});
  }
  el('evoStudySave').onclick=()=>saveArrow('scale');el('focStudySave').onclick=()=>saveArrow('foc');
  window.swsEquipmentSimulateArrow=(a,returnFn,target='scale')=>{
@@ -5546,7 +5619,7 @@ for(let p=20;p<=200;p+=10){b+='<path class="curve '+(p%20===0?"major":"")+'" d="
 let last=-1e3;let labels=[];for(let p=200;p>=20;p-=20){let yy=y(compute(M.maxL,p,state.gpi).foc);if(yy-last>=12){labels.push([p,yy]);last=yy}}for(const [p,yy] of labels){a+='<text class="axis" x="334" y="'+(yy+3.5)+'">'+p+'</text>'}
 a+='<text class="label" transform="translate(-5 166) rotate(-90)" text-anchor="middle">F.O.C. (%)</text><text class="label" transform="translate(368 166) rotate(-90)" text-anchor="middle">POINT (gr)</text>';a+='<text class="label" x="328" y="354" text-anchor="end">SHAFT LENGTH ('+state.unit+')</text><text class="label" x="32" y="'+(y(high)+10)+'">'+(state.mode==="outd"?"OUTD":"IND")+' '+low+'–'+high+'%</text>';
 $("base").innerHTML='<g clip-path="url(#foc-plotClip)">'+b+'</g>';$("axisLayer").innerHTML=a;renderSelection()}
-function renderSelection(){let {length:l,point:p,gpi:g}=state;let v=compute(l,p,g);let [low,high]=range();$("lengthBand").setAttribute("x",x(l)-6.5);$("weightBand").setAttribute("d",band(p));$("selectedCurve").setAttribute("d",curve(p));$("dot").setAttribute("cx",x(l));$("dot").setAttribute("cy",y(v.foc));$("lengthOut").innerHTML=rounded(state.unit==="mm"?l:l/25.4,state.unit==="mm"?1:3)+'<span> '+state.unit+'</span>';$("inchOut").textContent=state.unit==="mm"?rounded(l/25.4,3)+" inch":rounded(l,1)+" mm";$("pointOut").innerHTML=rounded(p,2)+'<span> gr</span>';$("focOut").innerHTML=v.foc.toFixed(1)+'<span> %</span>';$("zoneOut").textContent=v.foc<low?tr("参考範囲より低い","Below reference"):v.foc>high?tr("参考範囲より高い","Above reference"):tr("参考範囲内","In reference");$("focCard").classList.toggle("in-range",v.foc>=low&&v.foc<=high);$("massOut").textContent=v.total.toFixed(1)+" gr";$("rangeOut").textContent=state.mode.toUpperCase()+" "+low+"–"+high+"%";$("lenMinus").disabled=l<=600;$("lenPlus").disabled=l>=M.maxL-1e-6;$("ptMinus").disabled=p<=20;$("ptPlus").disabled=p>=200;window.swsTuningUpdateContext?.();window.swsTuningFocChanged?.();}
+function renderSelection(){let {length:l,point:p,gpi:g}=state;let v=compute(l,p,g);let [low,high]=range();$("lengthBand").setAttribute("x",x(l)-6.5);$("weightBand").setAttribute("d",band(p));$("selectedCurve").setAttribute("d",curve(p));$("dot").setAttribute("cx",x(l));$("dot").setAttribute("cy",y(v.foc));$("lengthOut").innerHTML=rounded(state.unit==="mm"?l:l/25.4,state.unit==="mm"?1:3)+'<span> '+state.unit+'</span>';$("inchOut").textContent=state.unit==="mm"?rounded(l/25.4,3)+" inch":rounded(l,1)+" mm";$("pointOut").innerHTML=rounded(p,2)+'<span> gr</span>';$("focOut").innerHTML=v.foc.toFixed(1)+'<span> %</span>';$("zoneOut").textContent=v.foc<low?tr("参考範囲より低い","Below reference"):v.foc>high?tr("参考範囲より高い","Above reference"):tr("参考範囲内","In reference");$("focCard").classList.toggle("in-range",v.foc>=low&&v.foc<=high);$("massOut").textContent=v.total.toFixed(1)+" gr";$("rangeOut").textContent=state.mode.toUpperCase()+" "+low+"–"+high+"%";$("lenMinus").disabled=l<=600;$("lenPlus").disabled=l>=M.maxL-1e-6;$("ptMinus").disabled=p<=20;$("ptPlus").disabled=p>=200;window.swsTuningFocChanged?.();window.swsTuningUpdateContext?.();}
 function setSelection(l,p,noSound=false){l=rounded(clamp(l,M.minL,M.maxL));p=rounded(clamp(p,M.minP,M.maxP));if(l===state.length&&p===state.point)return;state.length=l;state.point=p;renderSelection();if(!noSound)tick();save()}
 function setGpi(g){if(!Number.isFinite(g))return;g=rounded(clamp(g,3,20),3);let change=g!==state.gpi;state.gpi=g;$("gpi").value=g;$("gpiValue").value=String(g);if(change){redraw();tick();save()}}
 function setMode(mode){state.mode=mode;$("outd").setAttribute("aria-pressed",mode==="outd");$("ind").setAttribute("aria-pressed",mode==="ind");redraw();save()}
@@ -5567,7 +5640,7 @@ $("outd").onclick=()=>setMode("outd");$("ind").onclick=()=>setMode("ind");
 $("soundBtn").onclick=()=>{state.sound=!state.sound;prefs();if(state.sound)tick();save()};$("themeBtn").onclick=()=>{state.theme=isDark()?"light":"dark";prefs();save()};
 function refreshParts(){for(const k of Object.keys(partDefaults)){const e=$("part-"+k);e.value=state.partMissing.includes(k)?"":state.parts[k];e.placeholder=String(partDefaults[k]);e.removeAttribute("aria-invalid")};swsArrowPaintDiagram(document.getElementById("focExpertColor"),state.colors);document.getElementById("focExpertArrowName").textContent=state.arrowName}
 for(const k of Object.keys(partDefaults)){
- const input=$("part-"+k);input.addEventListener("change",()=>{const num=input.valueAsNumber;if(input.value===""||Number.isFinite(num)&&input.validity.valid){const blank=input.value==="";state.partMissing=state.partMissing.filter(x=>x!==k);if(blank)state.partMissing.push(k);state.parts=cleanParts({...state.parts,[k]:blank?partDefaults[k]:num});input.removeAttribute("aria-invalid");redraw();save()}else {input.setAttribute("aria-invalid","true");input.setAttribute("title",tr("入力範囲：","Range: ")+partLimits[k].join("–"))}})
+ const input=$("part-"+k);input.addEventListener("change",()=>{const num=input.valueAsNumber;if(input.value===""||Number.isFinite(num)&&input.validity.valid){const blank=input.value==="";state.partMissing=state.partMissing.filter(x=>x!==k);if(blank)state.partMissing.push(k);state.parts=cleanParts({...state.parts,[k]:blank?partDefaults[k]:num});input.removeAttribute("aria-invalid");redraw();save()}else {input.setAttribute("aria-invalid","true");input.setAttribute("title",tr("入力範囲：","Range: ")+partLimits[k].join("–"));window.swsTuningUpdateContext?.()}})
 }
 $("partsReset").onclick=()=>{state.parts={...partDefaults};state.partMissing=[];refreshParts();redraw();save()};
 function unitButtons(){ $("unitInch").setAttribute("aria-pressed",state.unit==="inch");$("unitMm").setAttribute("aria-pressed",state.unit==="mm");}
@@ -5578,12 +5651,13 @@ $("reset").onclick=()=>applyDraft({...initial,unit:state.unit,colors:state.color
 window.swsFocDraft={
  get:()=>({gpi:state.gpi,length:state.length,point:state.point,mode:state.mode,unit:state.unit,parts:{...state.parts},partMissing:[...state.partMissing],colors:swsArrowColors(state.colors),arrowName:state.arrowName}),
  defaults:()=>({gpi:initial.gpi,mode:initial.mode,unit:initial.unit,parts:{...partDefaults},colors:swsArrowColors(),arrowName:""}),
- set:applyDraft,persist,setColors:(c)=>{state.colors=swsArrowColors(c);refreshParts();persist();return true},
+ set:applyDraft,persist,setColors:(c)=>{state.colors=swsArrowColors(c);refreshParts();persist();window.swsTuningUpdateContext?.();return true},
  estimate:(q)=>{const d=normalize(q);return {...compute(d.length,d.point,d.gpi,d.parts),gpi:d.gpi}},
  estimateExact:(q)=>compute(q.length,q.point,q.gpi,cleanParts(q.parts))
 };
 const expertSheet=document.getElementById("focExpertSheet"),expertOpen=document.getElementById("focExpertOpen"),expertClose=document.getElementById("focExpertClose");
-expertOpen.onclick=()=>{refreshParts();expertSheet.hidden=false;expertClose.focus({preventScroll:true})};
+expertOpen.onclick=()=>{refreshParts();window.swsTuningUpdateContext?.();expertSheet.hidden=false;expertClose.focus({preventScroll:true})};
+document.getElementById('focExpertSave').onclick=()=>{document.activeElement?.blur();if(Object.keys(partDefaults).some(k=>$("part-"+k).getAttribute("aria-invalid")==="true"))return;window.swsTuningExpertSave?.()};
 expertClose.onclick=()=>{document.activeElement?.blur();if(Object.keys(partDefaults).some(k=>$("part-"+k).getAttribute("aria-invalid")==="true"))return;persist();sws960RollClose(expertSheet,()=>expertOpen.focus({preventScroll:true}))};
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!expertSheet.hidden&&document.getElementById("arrowColorSheet").hidden){e.preventDefault();e.stopImmediatePropagation();expertClose.click()}},true);
 prefs();unitButtons();setGpi(state.gpi);setMode(state.mode);refreshParts();window.swsFocOpen=()=>{prefs();redraw()};window.swsTuningUpdateContext?.();new MutationObserver(()=>{prefs();renderSelection()}).observe(document.documentElement,{attributes:true,attributeFilter:["data-sws-theme","lang"]});
@@ -5869,27 +5943,31 @@ prefs();unitButtons();setGpi(state.gpi);setMode(state.mode);refreshParts();windo
 (()=>{
  const $=id=>document.getElementById(id),t=(ja,en)=>document.documentElement.lang==='en'?en:ja;
  const root=$('eq956Dialog'),list=$('eq956List'),detail=$('eq956Detail'),title=$('eq956Title'),status=$('eq956Status'),footer=$('eq961Footer');
- let kind='arrow',onExit=null,onPick=null,selected='',draft=null,draftBack=null,dirty=false,showPalette=false,live=false,liveRet=null,liveList=null,validateCurrent=()=>true,lastValidation=[false,false];
+ let kind='arrow',onExit=null,onPick=null,picker=null,selected='',draft=null,draftBack=null,dirty=false,showPalette=false,live=false,liveRet=null,liveList=null,validateCurrent=()=>true,lastValidation=[false,false];
  function msg(s){status.textContent=s;status.hidden=!s}
  function btn(label,fn,cls=''){const b=document.createElement('button');b.type='button';b.textContent=label;const icons={'複製':'copy','Duplicate':'copy','保存':'save','Save':'save','この矢を削除する':'trash','Delete this arrow':'trash','COLOR':'palette','＋ 追加':'plus','＋ Add':'plus'};if(icons[label]){b.dataset.icon959=icons[label];if(icons[label]==='plus')b.textContent=label.replace(/^＋\s*/,'')}b.onclick=fn;if(cls)b.className=cls;return b}
  function fail(e){console.error(e);msg(t('保存・読込に失敗しました。元のデータは保持されています。','Unable to save/read. Existing data is retained.'))}
- function close(){if(root.classList.contains('sws960-closing')||root.classList.contains('paper961-busy'))return;
-  if(draft){if(live){if(!validateCurrent(false,true)){if(!confirm(t('入力内容に問題があります。変更を破棄して戻りますか？','Discard invalid edits and return?')))return;finishLive(false,null);return}finishLive(false,draft);return}
+ function close(){const choice=root.querySelector('.sws962-switch-confirm');if(choice){choice.querySelectorAll('button')[2].click();return}if(root.classList.contains('sws960-closing')||root.classList.contains('paper961-busy'))return;
+  if(draft){if(live){if(!validateCurrent(false,true)){if(!confirm(t('入力内容に問題があります。変更を破棄して戻りますか？','Discard invalid edits and return?')))return;finishLive(false,null);return}finishLive(sws962ArrowSaved(draft),draft);return}
    if(dirty&&!confirm(t('未保存の変更を破棄しますか？','Discard unsaved changes?')))return;const back=draftBack;draft=null;dirty=false;back?.(false);return}
-  const cb=onExit;onExit=null;onPick=null;sws960RollClose(root,cb)
+  const cb=onExit;onExit=null;onPick=null;picker=null;sws960RollClose(root,cb)
  }
  function finishLive(saved,a,target){const cb=liveRet;live=false;liveRet=null;liveList=null;draft=null;dirty=false;sws960RollClose(root,()=>cb?.(saved,a,target))}
  $('eq956Close').onclick=close;const listButton=btn(t('矢の一覧へ','Arrow list'),()=>{if(root.classList.contains('paper961-busy'))return;if(dirty&&!confirm(t('未保存の変更を破棄しますか？','Discard unsaved changes?')))return;if(live){const cb=liveList;live=false;liveRet=null;liveList=null;draft=null;sws960RollClose(root,cb)}else{draft=null;dirty=false;renderList(true)}});listButton.id='eq959List';listButton.hidden=true;$('eq956Close').before(listButton);
  function paper(from,to,direction,ms){if(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches){from.hidden=true;to.hidden=false;return}root.classList.add('paper961-busy');root.inert=true;from.hidden=false;to.hidden=false;from.dataset.caseOut=direction;to.dataset.caseIn=direction;
   setTimeout(()=>{from.hidden=true;delete from.dataset.caseOut;delete to.dataset.caseIn;root.classList.remove('paper961-busy');root.inert=false;$('eq956Close').focus({preventScroll:true})},ms)}
- function openList(k,exit,pick,id){live=false;liveRet=null;liveList=null;kind=k;onExit=exit;onPick=pick||null;selected=id||'';draft=null;dirty=false;renderList();root.hidden=false}
+ function openList(k,exit,pick,id,options=null){picker=options;live=false;liveRet=null;liveList=null;kind=k;onExit=exit;onPick=pick||null;selected=id||'';draft=null;dirty=false;renderList();root.hidden=false}
  function renderList(animate=false){listButton.hidden=true;list.hidden=false;footer.hidden=true;detail.hidden=true;title.textContent=kind==='bow'?'BOW LIST':'ARROW CASE';list.replaceChildren();msg('');
   try{const data=swsEquipmentRead();const rows=(kind==='bow'?data.bows:data.arrows).slice().sort((a,b)=>b.updatedAt-a.updatedAt);
-   if(!onPick)list.append(btn(t('＋ 追加','＋ Add'),()=>edit(kind,{id:'',name:'',...(kind==='arrow'?{unit:'mm',parts:swsSettingParts(),partMissing:Object.keys(swsSettingPartSpecs),colors:swsArrowColors()}: {bow:'RC',colors:swsEquipmentBowColors()})},()=>renderList(true))));
-   if(!rows.length){const p=document.createElement('p');p.textContent=onPick?t('未登録です。TOOL BOXの台帳から追加してください。','No items. Add equipment from TOOL BOX first.'):t('登録データがありません。','No registered items.');list.append(p)}
-   for(const item of rows){const b=btn('',()=>{if(onPick){const apply=onPick;onPick=null;onExit=null;sws960RollClose(root,()=>apply(item))}else edit(kind,item,()=>renderList(true))},'eq956-card');b.innerHTML=kind==='arrow'?swsArrowMarkup(item.name,item.colors):swsEquipmentBowMarkup(item.name,item.colors);const icon=document.createElement('span');icon.textContent=item.id===selected?'✓':'›';b.append(icon);if(kind==='arrow'){const info=document.createElement('small');info.className='case957-spec';const l=swsEquipmentMm(item.length,item.unit),g=Number(item.gpi),pt=Number(item.pointWeight),f=l>0&&g>0&&item.pointWeight!==''&&pt>=0?window.swsFocDraft.estimateExact({length:l,gpi:g,point:pt,parts:item.parts}).foc.toFixed(1)+'%':'—';info.textContent='SP '+(item.spine||'—')+' · '+(item.pounds||'—')+' lb · FOC '+f;b.append(info)}b.setAttribute('aria-label',item.name||t('名称未設定','Unnamed'));list.append(b)}
+   if(!onPick||picker)list.append(btn(t('＋ 追加','＋ Add'),()=>edit(kind,{id:'',name:'',...(kind==='arrow'?{unit:'mm',parts:swsSettingParts(),partMissing:Object.keys(swsSettingPartSpecs),colors:swsArrowColors()}: {bow:'RC',colors:swsEquipmentBowColors()})},()=>renderList(true))));
+   if(!rows.length){const p=document.createElement('p');p.textContent=onPick&&!picker?t('未登録です。TOOL BOXの台帳から追加してください。','No items. Add equipment from TOOL BOX first.'):t('登録データがありません。','No registered items.');list.append(p)}
+   for(const item of rows){const b=btn('',()=>{if(onPick){if(picker&&Object.keys(sws961CalcErrors(item)).length){edit(kind,item,()=>renderList(true));return}chooseItem(item)}else edit(kind,item,()=>renderList(true))},'eq956-card');b.innerHTML=kind==='arrow'?swsArrowMarkup(item.name,item.colors):swsEquipmentBowMarkup(item.name,item.colors);const icon=document.createElement('span');icon.textContent=item.id===selected?'✓':'›';b.append(icon);if(kind==='arrow'){const info=document.createElement('small');info.className='case957-spec';const l=swsEquipmentMm(item.length,item.unit),g=Number(item.gpi),pt=Number(item.pointWeight),f=l>0&&g>0&&item.pointWeight!==''&&pt>=0?window.swsFocDraft.estimateExact({length:l,gpi:g,point:pt,parts:item.parts}).foc.toFixed(1)+'%':'—';info.textContent='SP '+(item.spine||'—')+' · '+(item.pounds||'—')+' lb · FOC '+f;b.append(info)}b.setAttribute('aria-label',item.name||t('名称未設定','Unnamed'));list.append(b)}
   }catch(e){fail(e)}
   if(animate)paper(detail,list,'left',400);
+ }
+ function chooseItem(item,fromDetail=false){
+  const proceed=()=>{const apply=onPick;onPick=null;onExit=null;picker=null;draft=null;dirty=false;sws960RollClose(root,()=>apply?.(item))};
+  if(picker?.before)picker.before(item,proceed,fromDetail);else proceed()
  }
  function field(host,label,key,opts={}){const l=document.createElement('label');l.className='eq956-field'+(opts.wide?' eq956-wide':'');l.textContent=label;let el;
   if(opts.options){el=document.createElement('select');for(const [value,name] of opts.options){const o=document.createElement('option');o.value=value;o.textContent=name;el.append(o)}}
@@ -5902,7 +5980,7 @@ prefs();unitButtons();setGpi(state.gpi);setMode(state.mode);refreshParts();windo
  }
  let refresh=()=>{};
  function edit(k,item,back){if(root.classList.contains('paper961-busy'))return;const fromList=!root.hidden&&!list.hidden;kind=k;draft=swsEquipmentClean(kind,{...item,id:item.id||'draft-'+swsSettingId()});if(!item.id)draft.id='';draftBack=back;dirty=false;showPalette=false;renderDetail();root.hidden=false;if(fromList)paper(list,detail,'right',650)}
- function renderDetail(){listButton.hidden=kind!=='arrow';list.hidden=true;detail.hidden=false;detail.replaceChildren();footer.replaceChildren();footer.hidden=false;title.textContent=(kind==='arrow'?'ARROW':'BOW')+' DETAIL';msg('');
+ function renderDetail(){listButton.hidden=kind!=='arrow'||live;list.hidden=true;detail.hidden=false;detail.replaceChildren();footer.replaceChildren();footer.hidden=false;title.textContent=(kind==='arrow'?'ARROW':'BOW')+' DETAIL';msg('');
   const fields=document.createElement('div');fields.className='eq956-fields';field(fields,t('名前','Name'),'name',{wide:true});detail.append(fields);
   const art=document.createElement('div');art.className='eq956-visual';detail.append(art);
   const colorLine=document.createElement('div');colorLine.className='eq956-colorline';const swatches=document.createElement('div');swatches.className='eq956-swatches';colorLine.append(swatches,btn('COLOR',()=>{if(kind==='arrow')window.swsOpenArrowColor?.(draft.colors,c=>{draft.colors=c;dirty=true;refresh();return true},draft.name);else{showPalette=!showPalette;palette.hidden=!showPalette}}));detail.append(colorLine);
@@ -5934,20 +6012,29 @@ prefs();unitButtons();setGpi(state.gpi);setMode(state.mode);refreshParts();windo
    if(first&&focus)first.focus();msg(first?t('赤枠の項目を確認してください。','Check the highlighted fields.'):'');return !first
   }
   validateCurrent=validate;
-  if(kind==='arrow'){const nav=document.createElement('div');nav.className='eq956-actions';for(const [target,label] of [['foc','F.O.C. TESTER'],['scale','SPINE SCALE']])nav.append(btn(label,()=>{if(root.classList.contains('paper961-busy')||!validate(false,true))return;const a={...draft,parts:{...draft.parts},partMissing:[...draft.partMissing],colors:[...draft.colors]};if(live){finishLive(false,a,target);return}const ok=window.swsEquipmentSimulateArrow(a,(next,apply)=>{draft=next;try{const stored=swsEquipmentRead().arrows.find(x=>x.id===draft.id),fields=['name','brand','model','spine','length','unit','gpi','pointWeight','pointLength','pounds','memo','mode','parts','partMissing','colors'];dirty=!stored||fields.some(k=>JSON.stringify(stored[k])!==JSON.stringify(draft[k]))}catch(_){dirty=dirty||apply}renderDetail();root.hidden=false},target);if(ok)sws960RollClose(root);else msg(t('入力範囲を確認してください。','Check input ranges.'))}));footer.append(nav)}
+  if(kind==='arrow'&&picker){const nav=document.createElement('div');nav.className='eq956-actions';nav.append(btn(t('この矢で試す','Try this arrow'),()=>{if(root.classList.contains('paper961-busy')||!validate(false,true))return;chooseItem({...draft},true)}));footer.append(nav)}else if(kind==='arrow'){const nav=document.createElement('div');nav.className='eq956-actions';for(const [target,label] of [['foc','F.O.C. TESTER'],['scale','SPINE SCALE']])nav.append(btn(label,()=>{if(root.classList.contains('paper961-busy')||!validate(false,true))return;const a={...draft,parts:{...draft.parts},partMissing:[...draft.partMissing],colors:[...draft.colors]};if(live){finishLive(false,a,target);return}const ok=window.swsEquipmentSimulateArrow(a,(next,apply)=>{draft=next;try{const stored=swsEquipmentRead().arrows.find(x=>x.id===draft.id),fields=['name','brand','model','spine','length','unit','gpi','pointWeight','pointLength','pounds','memo','mode','parts','partMissing','colors'];dirty=!sws962ArrowSaved(draft)}catch(_){dirty=dirty||apply}renderDetail();root.hidden=false},target);if(ok)sws960RollClose(root);else msg(t('入力範囲を確認してください。','Check input ranges.'))}));footer.append(nav)}
   const actions=document.createElement('div');actions.className='eq956-actions';
   actions.append(btn(t('複製','Duplicate'),()=>{draft={...draft,id:'',name:draft.name?draft.name+' (copy)':''};dirty=true;renderDetail()}));
-  actions.append(btn(t('保存','Save'),()=>{if(root.classList.contains('paper961-busy')||!validate(true,live))return;try{const data=swsEquipmentRead(),rows=kind==='arrow'?data.arrows:data.bows;const item=swsEquipmentClean(kind,{...draft,id:draft.id||swsSettingId(),name:draft.name.trim(),updatedAt:Date.now()});const i=rows.findIndex(p=>p.id===item.id);if(i<0)rows.push(item);else rows[i]=item;swsEquipmentWrite(data);dirty=false;if(live){finishLive(true,item);return}draft=null;const back=draftBack;back?.(true)}catch(e){fail(e)}}));
+  const saveBtn=btn(t('保存','Save'),()=>{
+   if(root.classList.contains('paper961-busy')||!validate(true,live||!!picker))return;
+   try{
+    if(kind==='arrow')draft=sws962CommitArrow(draft);
+    else{const data=swsEquipmentRead(),rows=data.bows,item=swsEquipmentClean(kind,{...draft,id:draft.id||swsSettingId(),name:draft.name.trim(),updatedAt:Date.now()});const i=rows.findIndex(p=>p.id===item.id);if(i<0)rows.push(item);else rows[i]=item;swsEquipmentWrite(data);draft=item}
+    dirty=false;renderDetail();window.swsTuningUpdateContext?.()
+   }catch(e){fail(e)}
+  });saveBtn.id='eq962Save';actions.append(saveBtn);
   footer.append(actions);
   if(draft.id&&!live)footer.append(btn(t('この矢を削除する','Delete this arrow'),()=>{if(!confirm(t('ARROW CASEから削除しますか？','Delete from ARROW CASE?')))return;try{const data=swsEquipmentRead(),k=kind==='arrow'?'arrows':'bows';data[k]=data[k].filter(p=>p.id!==draft.id);swsEquipmentWrite(data);dirty=false;draft=null;draftBack?.()}catch(e){fail(e)}}));
   refresh=()=>{art.innerHTML=kind==='arrow'?swsArrowMarkup(draft.name,draft.colors).replace('viewBox="0 0 340 55"','viewBox="0 0 340 72"').replace('</svg>','<g stroke="#8a806d" stroke-width=".8" fill="none"><path d="M4 40V57H337V40M23 40V57M312 40V57"/></g><g fill="currentColor" text-anchor="middle" font-size="9"><text x="13" y="68">②</text><text x="168" y="68">① SHAFT</text><text x="324" y="68">③</text><text x="70" y="8">④</text></g></svg>'):swsEquipmentBowMarkup(draft.name,draft.colors);swatches.replaceChildren();for(const c of draft.colors){const sp=document.createElement('span');sp.style.background=c;swatches.append(sp)}
    if(result){const note=$('eq961DefaultNote');note.hidden=!draft.partMissing.length;note.textContent=t('空欄は既定値で概算','Blank fields use defaults');const l=swsEquipmentMm(draft.length,draft.unit),p=Number(draft.pointWeight),g=Number(draft.gpi);
     if(l>0&&draft.pointWeight!==''&&p>=0&&g>0){const est=window.swsFocDraft.estimateExact({length:l,point:p,gpi:g,parts:draft.parts});$('eq956Foc').textContent=est.foc.toFixed(1)+'%';$('eq956Mass').textContent=est.total.toFixed(1)+' gr'}else{$('eq956Foc').textContent=$('eq956Mass').textContent='—'}
    }
+    const invalid=Array.from(detail.querySelectorAll('input[type=number]')).some(e=>e.value!==''&&(!e.validity.valid||!Number.isFinite(e.valueAsNumber)));
+   sws962PaintSave(saveBtn,!invalid&&(kind==='arrow'?sws962ArrowSaved(draft):!!draft.id&&!dirty));
   };refresh()
  }
  window.swsEquipmentOpen=openList;
- window.swsEquipmentEditArrow=(a,ret,toList)=>{onExit=null;onPick=null;live=true;liveRet=ret;liveList=toList;edit('arrow',a,()=>{})};
+ window.swsEquipmentEditArrow=(a,ret,toList)=>{onExit=null;onPick=null;picker=null;live=true;liveRet=ret;liveList=toList;edit('arrow',a,()=>{})};
  $('eqArrowOpen').onclick=()=>{ $('swsToolBoxDialog').hidden=true;openList('arrow',()=>$('swsToolBoxDialog').hidden=false) };
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!root.hidden&&$('arrowColorSheet').hidden){e.preventDefault();e.stopImmediatePropagation();close()}},true);
 })();
@@ -6115,105 +6202,123 @@ prefs();unitButtons();setGpi(state.gpi);setMode(state.mode);refreshParts();windo
 #sight960Dialog [hidden]{display:none!important}
 </style>
 
-<script id="swsSight960UI">
-(()=>{
+<script id="swsSight960UI">(()=>{
  const $=id=>document.getElementById(id),root=$('sight960Dialog'),body=$('sight960Body'),back=$('sight960Back'),status=$('sight960Status'),footer=$('sight961Footer');
  const t=(ja,en)=>document.documentElement.lang==='en'?en:ja;
- let screen='list',current=null,draft=null,dirty=false,returnTo='list';
+ let screen='list',current=null,draft=null,editing=false,dirty=false,rowHost,form,artView,saveButton;
  const node=(tag,cls='',text='')=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text)e.textContent=text;return e};
  const btn=(label,fn,cls='')=>{const b=node('button',cls,label);b.type='button';b.onclick=fn;return b};
  const msg=text=>{status.textContent=text;status.hidden=!text};
- function failure(e){console.error(e);msg(t('保存・読込に失敗しました。','Unable to save or read.'))}
+ function failure(e){console.error(e);msg(t('保存・読込に失敗しました。元のデータは保持されています。','Unable to save or read. Existing data is retained.'))}
  const clone=x=>JSON.parse(JSON.stringify(x));
- const handleName=p=>[p.handleMaker,p.handle].filter(Boolean).join(' ')||'—';
- const memoName=p=>p.name||[p.handleMaker,p.handle].filter(Boolean).join(' ')||(p.bow==='BB'?'CRAWL':'SIGHT');
+ const crawl=p=>p.recordType==='crawl';
+ const memoName=p=>p.name||[p.handleMaker,p.handle].filter(Boolean).join(' ')||(crawl(p)?'CRAWL':'SIGHT');
  function riser(p){
-  const c=swsSight960Colors.includes(p.color)?p.color:'#829987';
-  return '<svg viewBox="0 0 70 180" role="img" aria-label="'+t('ハンドルの色','Handle color')+'"><path d="M50 3L63 12 47 36 32 57 28 70 40 82 39 98 29 110 34 127 47 149 63 169 50 177 31 151 18 130 16 113 23 97 24 83 14 70 20 52 32 29Z" fill="'+c+'" stroke="#52635c" stroke-width="1.5" stroke-linejoin="round"/><path d="M52 13L35 38 27 56M24 117L31 136 51 166" fill="none" stroke="#fff" opacity=".38" stroke-width="2"/><path d="M27 79L40 82 39 98 25 101 24 94 25 85Z" fill="#3d4945" stroke="#26332e"/><g fill="#eff1e9" stroke="#5d7067" stroke-width="1"><circle cx="48" cy="19" r="4"/><circle cx="34" cy="39" r="3"/><circle cx="25" cy="61" r="3"/><circle cx="25" cy="121" r="3"/><circle cx="37" cy="143" r="3"/><circle cx="49" cy="162" r="4"/></g></svg>';
+  const c=swsSight960Colors.includes(p.color)?p.color:'#829987',ink='#36443d';
+  const shape=p.bow==='CP'?
+   '<path d="M15 58L37 45Q53 81 53 96V125Q53 154 37 180L15 167Q32 139 32 125V96Q32 76 15 58Z" fill="'+c+'" stroke="'+ink+'" stroke-width="1.8" stroke-linejoin="round"/><path d="M32 96H53V125H32Z" fill="'+ink+'"/><path d="M15 58L88 15M15 167L88 208" stroke="'+ink+'" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M88 15V208" stroke="'+ink+'" stroke-width="1.7" fill="none"/>' :
+   '<path d="M61 13L77 16L75 29Q51 78 49 96L49 125Q50 151 75 194L77 207L61 211Q27 165 26 125L26 96Q31 53 61 13Z" fill="'+c+'" stroke="'+ink+'" stroke-width="1.8" stroke-linejoin="round"/><path d="M26 96H49V125H26Z" fill="'+ink+'"/>';
+  return '<svg viewBox="0 0 105 224" role="img" aria-label="'+p.bow+' '+t('ハンドル','Handle')+'">'+shape+'</svg>';
  }
- const arrowLabel=p=>{try{const a=swsEquipmentRead().arrows.find(a=>a.id===p.arrowId);return a?.name||p.arrowName||'—'}catch(_){return p.arrowName||'—'}};
- function blank(){return swsSight960Clean({id:'draft',rows:[],color:'#829987',bow:'BB',mode:'OUTD',crawlUnit:'mm'})}
+ const arrowLabel=p=>{try{return swsEquipmentRead().arrows.find(a=>a.id===p.arrowId)?.name||p.arrowName||'—'}catch(_){return p.arrowName||'—'}};
+ function blank(){return swsSight960Clean({id:'draft',rows:[],color:'#829987',bow:'BB',recordType:'crawl',mode:'OUTD',crawlUnit:'mm'})}
  function clear(s){screen=s;body.replaceChildren();footer.replaceChildren();footer.hidden=true;body.scrollTop=0;msg('')}
  function list(){
-  clear('list');current=null;draft=null;dirty=false;
-  body.append(btn(t('＋ 追加','＋ Add'),()=>edit(blank(),false),'sight960-primary'));
+  clear('list');current=null;draft=null;editing=false;dirty=false;
+  body.append(btn(t('＋ 追加','＋ Add'),()=>openRecord(blank(),true),'sight960-primary'));
   try{
    const a=swsSight960Read().sort((a,b)=>b.updatedAt-a.updatedAt);
    if(!a.length)body.append(node('small','',t('登録されたサイトメモはありません。','No saved sight memos yet.')));
-   for(const p of a){const b=btn('',()=>view(p),'sight960-card');const art=node('span');art.innerHTML=riser(p);const info=node('span');info.append(node('strong','',memoName(p)),node('small','',(p.bow==='BB'?'CRAWL':'SIGHT')+' · '+(p.weight?p.weight+' lb':'—')),node('small','',arrowLabel(p)));b.append(art,info,node('span','','›'));body.append(b)}
+   for(const p of a){
+    const b=btn('',()=>openRecord(p,false),'sight960-card'),art=node('span'),info=node('span');art.innerHTML=riser(p);
+    info.append(node('strong','',memoName(p)),node('small','',p.bow+' · '+(crawl(p)?'CRAWL':'SIGHT')+' · '+(p.weight?p.weight+' lb':'—')),node('small','',arrowLabel(p)));
+    b.append(art,info,node('span','','›'));body.append(b)
+   }
   }catch(e){failure(e)}
  }
- function view(p){
-  clear('view');current=p;draft=null;dirty=false;
-  const heading=node('div','sight960-line');heading.append(node('strong','',memoName(p)),btn(t('✎ 編集','✎ Edit'),()=>edit(p,true)));body.append(heading);
-  const summary=node('div','sight960-summary'),art=node('div');art.innerHTML=riser(p);const info=node('div','sight960-info');
-  const group=(label,value)=>{const d=node('div');d.append(node('small','',label),node('strong','',value));return d};
-  info.append(group('HANDLE',handleName(p)),group('ARROW',arrowLabel(p)),node('div','','DRAW WEIGHT  '+(p.weight?p.weight+' lb':'—')));
-  if(p.bow!=='BB'){info.append(group('SIGHT',[p.sightMaker,p.sightModel].filter(Boolean).join(' ')||'—'),node('div','','SIGHT EXTENSION  '+(p.extension?p.extension+' '+p.extensionUnit:'—')))}
-  summary.append(art,info);body.append(summary);
-  const table=node('div','sight960-table'),head=node('div');head.append(node('small','','DISTANCE'),node('small','',p.bow==='BB'?'CRAWL ('+p.crawlUnit+')':'SIGHT'));table.append(head);
-  for(const r of p.rows.slice().sort((a,b)=>Number(b.distance)-Number(a.distance))){const row=node('div');row.append(node('span','',r.distance+' m'),node('strong','',r.value||'—'));table.append(row)}
-  body.append(table,btn(t('＋ 距離を追加','＋ Add distance'),()=>{edit(p,true);addRow(true)}));
-  if(p.memo){const m=node('div');m.append(node('small','','MEMO'),node('div','',p.memo));m.style.whiteSpace='pre-wrap';m.style.overflowWrap='anywhere';body.append(m)}
-  const actions=node('div','sight960-actions');actions.append(btn(t('⧉ 複製','⧉ Duplicate'),()=>{const q=clone(p);q.id='draft';q.name=memoName(p)+t('（複製）',' (copy)');edit(q,false,'view');dirty=true}),btn(t('削除','Delete'),()=>{if(!confirm(t('このサイトメモを削除しますか？','Delete this sight memo?')))return;try{swsSight960Write(swsSight960Read().filter(x=>x.id!==p.id));list()}catch(e){failure(e)}}));body.append(actions);
- }
- let rowHost,form,artView;
+ function openRecord(p,isEdit){current=p.id==='draft'?null:clone(p);draft=clone(p);editing=isEdit;dirty=!current;renderRecord()}
+ function touch(){dirty=true;if(saveButton)sws962PaintSave(saveButton,false)}
  function field(host,label,key,options={}){
-  const l=node('label','sight960-field'),caption=node('span','',label);l.append(caption);
+  const l=node('label','sight960-field'+(options.wide?' sight962-wide':'')),caption=node('span','',label);l.append(caption);
+  if(!editing){
+   const v=options.readValue??(options.choices?options.choices.find(x=>x[0]===draft[key])?.[1]:draft[key])??'';
+   const out=node('span','sight962-value',String(v)||'—');l.append(out);host.append(l);return out
+  }
   const e=node(options.choices?'select':options.memo?'textarea':'input');e.id='sight960-'+key;
   if(options.choices){for(const [value,title] of options.choices){const o=node('option','',title);o.value=value;e.append(o)}}
-  else if(options.memo)e.maxLength=4000;
+  else if(options.memo){e.maxLength=4000;e.rows=2}
   else{e.type=options.numeric?'number':'text';if(options.numeric){e.min=0;e.step='any';e.inputMode='decimal'}else e.maxLength=120}
-  e.value=draft[key]??'';e.oninput=()=>{draft[key]=e.value;dirty=true;if(options.onchange)options.onchange(e.value)};
-  l.append(e);host.append(l);return e;
+  e.value=draft[key]??'';e.oninput=()=>{draft[key]=e.value;touch();options.onchange?.(e.value)};
+  l.append(e);host.append(l);return e
  }
- function edit(p,existing,origin=existing?'view':'list'){
-  draft=clone(p);if(!existing)draft.id='draft';returnTo=origin;dirty=false;renderEdit();
+ function toggleType(next,bow=draft.bow){
+  if(next===draft.recordType&&bow===draft.bow)return;
+  if(next!==draft.recordType&&draft.rows.some(r=>r.value.trim())&&!confirm(t('SIGHTとCRAWLの種類を変更すると、距離は残り記録値は空欄になります。変更しますか？','Changing SIGHT/CRAWL keeps distances but clears their values. Continue?')))return;
+  if(next!==draft.recordType)draft.rows.forEach(r=>r.value='');
+  draft.bow=bow;draft.recordType=next;draft.crawlUnit='mm';touch();renderRecord()
  }
- function renderEdit(){
-  clear('edit');form=node('div','sight960-form');body.append(form);
-  field(form,'GEAR NAME','name');
-  const visual=node('div','sight960-editvisual');artView=node('div');artView.innerHTML=riser(draft);const colors=node('div');colors.append(node('small','','HANDLE COLOR'));const palette=node('div','sight960-palette');
-  const names=['Sand','White','Silver','Black','Burgundy','Red','Pink','Orange','Yellow','Green','Sky blue','Blue','Purple','Brown','Sage','Lime'];
-  swsSight960Colors.forEach((c,i)=>{const b=btn('',()=>{draft.color=c;dirty=true;artView.innerHTML=riser(draft);for(const x of palette.children)x.setAttribute('aria-pressed',String(x.dataset.color===c))});b.style.setProperty('--swatch',c);b.dataset.color=c;b.setAttribute('aria-label',names[i]);b.setAttribute('aria-pressed',String(c===draft.color));palette.append(b)});colors.append(palette);visual.append(artView,colors);form.append(visual);
-  field(form,'HANDLE BRAND','handleMaker');field(form,'HANDLE MODEL','handle');
+ function selector(host,items,value,fn,disabled=()=>false){
+  const g=node('div','sight961-switch');for(const [key,label] of items){const b=btn(label,()=>fn(key));b.setAttribute('aria-pressed',String(key===value));b.disabled=!editing||disabled(key);g.append(b)}host.append(g);return g
+ }
+ function renderRecord(){
+  clear('record');form=node('div','sight960-form sight962-form');body.append(form);
+  const name=node('div','sight962-name');field(name,'GEAR NAME','name',{wide:true});if(!editing)name.append(btn(t('✎ 編集','✎ Edit'),()=>{editing=true;renderRecord()}));form.append(name);
+  const types=node('div','sight962-types');
+  selector(types,[['RC','RC'],['BB','BB'],['CP','CP']],draft.bow,b=>toggleType(b===draft.bow?draft.recordType:b==='BB'?'crawl':'sight',b));
+  selector(types,[['sight','SIGHT'],['crawl','CRAWL']],draft.recordType,r=>toggleType(r),r=>draft.bow==='BB'&&r==='sight');form.append(types);
+  const visual=node('div','sight960-editvisual'+(editing?'':' sight962-readvisual'));artView=node('div','sight962-bow');artView.innerHTML=riser(draft);
+  const colors=node('div');colors.append(node('small','','HANDLE COLOR'));
+  if(editing){
+   const palette=node('div','sight960-palette');const names=['Sand','White','Silver','Black','Burgundy','Red','Pink','Orange','Yellow','Green','Sky blue','Blue','Purple','Brown','Sage','Lime'];
+   swsSight960Colors.forEach((c,i)=>{const b=btn('',()=>{draft.color=c;touch();artView.innerHTML=riser(draft);for(const x of palette.children)x.setAttribute('aria-pressed',String(x.dataset.color===c))});b.style.setProperty('--swatch',c);b.dataset.color=c;b.setAttribute('aria-label',names[i]);b.setAttribute('aria-pressed',String(c===draft.color));palette.append(b)});colors.append(palette)
+  }else{const sw=node('span','sight962-colorchip');sw.style.background=draft.color;colors.append(sw)}
+  visual.append(artView,colors);form.append(visual);
+  const fields=node('div','sight962-grid');
+  field(fields,'HANDLE BRAND','handleMaker');field(fields,'HANDLE MODEL','handle');field(fields,'LIMB BRAND','limbMaker');field(fields,'LIMB MODEL','limbModel');
+  field(fields,'LIMB WEIGHT (lb)','weight',{numeric:true});
   let arrows=[];try{arrows=swsEquipmentRead().arrows.slice().sort((a,b)=>a.name.localeCompare(b.name))}catch(e){failure(e)}
-  const choices=[['',draft.arrowId?'—':draft.arrowName||t('未選択','Not selected')],...arrows.map(a=>[a.id,a.name||'—'])];
-  if(draft.arrowId&&!arrows.some(a=>a.id===draft.arrowId))choices.push([draft.arrowId,draft.arrowName||t('保存済みの名前','Saved name')]);
-  field(form,'ARROW CASE','arrowId',{choices,onchange:id=>{const a=arrows.find(x=>x.id===id);draft.arrowName=a?.name||''}});
-  field(form,'DRAW WEIGHT (lb)','weight',{numeric:true});
-  const switchLine=node('div','sight960-line'),switcher=node('div','sight961-switch');
-  for(const [label,isCrawl] of [['SIGHT',false],['CRAWL',true]]){const b=btn(label,()=>{if((draft.bow==='BB')===isCrawl)return;if(draft.rows.some(r=>r.value.trim())&&!confirm(t('種類を変更すると距離を残し値を消去します。変更しますか？','Change type and clear values but keep distances?')))return;draft.rows.forEach(r=>r.value='');draft.bow=isCrawl?'BB':'RC';draft.crawlUnit='mm';dirty=true;renderEdit()});b.setAttribute('aria-pressed',String((draft.bow==='BB')===isCrawl));switcher.append(b)}switchLine.append(node('small','','DISTANCE'),switcher);form.append(switchLine);
-  if(draft.bow!=='BB'){
-   field(form,'SIGHT BRAND','sightMaker');field(form,'SIGHT MODEL','sightModel');field(form,'SIGHT EXTENSION','extension',{numeric:true});
-   let old=draft.extensionUnit;field(form,t('長さ単位','Length unit'),'extensionUnit',{choices:[['mm','mm'],['inch','inch']],onchange:u=>{if(draft.extension!==''&&Number.isFinite(Number(draft.extension))&&u!==old){draft.extension=String(Number((Number(draft.extension)*(u==='inch'?1/25.4:25.4)).toFixed(4)));$('sight960-extension').value=draft.extension}old=u}});
+  const choices=[['',draft.arrowId?'—':draft.arrowName||t('未選択','Not selected')],...arrows.map(a=>[a.id,a.name||'—'])];if(draft.arrowId&&!arrows.some(a=>a.id===draft.arrowId))choices.push([draft.arrowId,draft.arrowName||t('保存済みの名前','Saved name')]);
+  field(fields,'ARROW CASE','arrowId',{choices,readValue:arrowLabel(draft),onchange:id=>{draft.arrowName=arrows.find(x=>x.id===id)?.name||''}});
+  if(draft.bow!=='BB'&&!crawl(draft)){
+   field(fields,'SIGHT BRAND','sightMaker');field(fields,'SIGHT MODEL','sightModel');
+   let old=draft.extensionUnit;field(fields,'SIGHT EXTENSION','extension',{numeric:true,readValue:draft.extension?draft.extension+' '+draft.extensionUnit:'—'});
+   field(fields,t('長さ単位','Length unit'),'extensionUnit',{choices:[['mm','mm'],['inch','inch']],onchange:u=>{if(draft.extension!==''&&Number.isFinite(Number(draft.extension))&&u!==old){draft.extension=String(Number((Number(draft.extension)*(u==='inch'?1/25.4:25.4)).toFixed(6)));$('sight960-extension').value=draft.extension}old=u}})
   }
-  const labels=node('div','sight960-editrow');labels.append(node('small','','DISTANCE (m)'),node('small','',draft.bow==='BB'?'CRAWL ('+draft.crawlUnit+')':'SIGHT'),node('span'));form.append(labels);
-  rowHost=node('div','sight960-form');form.append(rowHost);drawRows();
-  form.append(btn(t('＋ 距離を追加','＋ Add distance'),()=>addRow(true)));
-  field(form,'MEMO','memo',{memo:true});
-  footer.hidden=false;footer.append(btn(t('保存','Save'),save,'sight960-primary'));
+  form.append(fields);
+  const labels=node('div','sight960-editrow sight962-rowhead');labels.append(node('small','','DISTANCE (m)'),node('small','',crawl(draft)?'CRAWL (mm)':'SIGHT'),node('span'));form.append(labels);
+  rowHost=node('div','sight960-form sight962-rows');form.append(rowHost);drawRows();
+  if(editing)form.append(btn(t('＋ 距離を追加','＋ Add distance'),()=>addRow(true),'sight962-addrow'));
+  else form.append(btn(t('＋ 距離を追加','＋ Add distance'),()=>{editing=true;renderRecord();addRow(true)},'sight962-addrow'));
+  field(form,'MEMO','memo',{memo:true,wide:true});
+  footer.hidden=false;const actions=node('div','sight962-footer');
+  if(!editing&&current){
+   const duplicate=btn(t('複製','Duplicate'),()=>{const p=clone(current);p.id='draft';p.name=memoName(p)+t('（複製）',' (copy)');openRecord(p,true)});duplicate.dataset.icon959='copy';
+   const del=btn(t('削除','Delete'),()=>{if(!confirm(t('このサイトメモを削除しますか？','Delete this sight memo?')))return;try{swsSight960Write(swsSight960Read().filter(x=>x.id!==current.id));list()}catch(e){failure(e)}});del.dataset.icon959='trash';actions.append(duplicate,del)
+  }
+  saveButton=btn(t('保存','Save'),()=>{if(editing)save();else{editing=true;renderRecord()}},'sight962-save');sws962PaintSave(saveButton,!dirty&&!!current);saveButton.disabled=!editing;actions.append(saveButton);footer.append(actions)
  }
  function drawRows(){
   rowHost.replaceChildren();
-  draft.rows.forEach((r,i)=>{const row=node('div','sight960-editrow');const d=node('input');d.type='number';d.min='0.01';d.step='any';d.inputMode='decimal';d.value=r.distance;d.setAttribute('aria-label','DISTANCE '+(i+1));d.oninput=()=>{r.distance=d.value;dirty=true};
-   const v=node('input');v.type='text';v.inputMode='decimal';v.maxLength=80;v.value=r.value;v.setAttribute('aria-label',(draft.bow==='BB'?'CRAWL':'SIGHT')+' '+(i+1));v.oninput=()=>{r.value=v.value;dirty=true};
-   const del=btn('×',()=>{draft.rows.splice(i,1);dirty=true;drawRows()});del.setAttribute('aria-label',t('距離を削除','Remove distance')+' '+(i+1));row.append(d,v,del);rowHost.append(row)});
+  const rows=editing?draft.rows:draft.rows.slice().sort((a,b)=>Number(b.distance)-Number(a.distance));
+  rows.forEach((r,i)=>{
+   const row=node('div','sight960-editrow');
+   if(!editing){row.append(node('span','sight962-value',r.distance+' m'),node('strong','sight962-value',r.value||'—'),node('span'));rowHost.append(row);return}
+   const d=node('input');d.type='number';d.min='0.01';d.step='any';d.inputMode='decimal';d.value=r.distance;d.setAttribute('aria-label','DISTANCE '+(i+1));d.oninput=()=>{r.distance=d.value;touch()};
+   const v=node('input');v.type='text';v.inputMode='decimal';v.maxLength=80;v.value=r.value;v.setAttribute('aria-label',(crawl(draft)?'CRAWL':'SIGHT')+' '+(i+1));v.oninput=()=>{r.value=v.value;touch()};
+   const del=btn('×',()=>{draft.rows.splice(i,1);touch();drawRows()});del.setAttribute('aria-label',t('距離を削除','Remove distance')+' '+(i+1));row.append(d,v,del);rowHost.append(row)
+  })
  }
- function addRow(focus){if(draft.rows.length>=200)return;draft.rows.push({distance:'',value:''});dirty=true;drawRows();if(focus)rowHost.lastElementChild.firstElementChild.focus()}
+ function addRow(focus){if(draft.rows.length>=200)return;draft.rows.push({distance:'',value:''});touch();drawRows();if(focus)rowHost.lastElementChild.firstElementChild.focus()}
  function save(){
-  if(!form.querySelectorAll)return;
-  for(const e of form.querySelectorAll('input[type=number]'))if(e.value!==''&&!e.validity.valid){msg(t('数値を確認してください。','Check numeric values.'));e.focus();return}
-  const rows=draft.rows.filter(r=>r.distance.trim()||r.value.trim());
-  const seen=new Set();
+  for(const e of form.querySelectorAll('input[type=number]'))if(e.value!==''&&(!e.validity.valid||!Number.isFinite(e.valueAsNumber))){msg(t('数値を確認してください。','Check numeric values.'));e.focus();return}
+  const rows=draft.rows.filter(r=>r.distance.trim()||r.value.trim()),seen=new Set();
   for(const r of rows){const d=Number(r.distance);if(!(d>0&&Number.isFinite(d))||seen.has(d)){msg(t('距離を正しく入力してください（同じ距離は1件のみ）。','Enter valid, unique distances.'));return}seen.add(d)}
-  try{const all=swsSight960Read();const p=swsSight960Clean({...draft,id:draft.id==='draft'?swsSettingId():draft.id,rows,updatedAt:Date.now()});const i=all.findIndex(x=>x.id===p.id);if(i<0)all.push(p);else all[i]=p;swsSight960Write(all);view(p)}catch(e){failure(e)}
+  try{const all=swsSight960Read(),p=swsSight960Clean({...draft,id:draft.id==='draft'?swsSettingId():draft.id,name:draft.name.trim(),rows,updatedAt:Date.now()});const i=all.findIndex(x=>x.id===p.id);if(i<0)all.push(p);else all[i]=p;swsSight960Write(all);current=clone(p);draft=clone(p);dirty=false;editing=false;renderRecord()}catch(e){failure(e)}
  }
  function goBack(){
   if(root.classList.contains('sws960-closing'))return;
-  if(screen==='edit'){if(dirty&&!confirm(t('未保存の変更を破棄しますか？','Discard unsaved changes?')))return;if(returnTo==='view'&&current)view(current);else list();return}
-  if(screen==='view'){list();return}
-  sws960RollClose(root,()=>{$('swsToolBoxDialog').hidden=false;$('sightMemoOpen957').focus({preventScroll:true})});
+  if(screen==='record'){if(editing&&dirty&&!confirm(t('未保存の変更を破棄しますか？','Discard unsaved changes?')))return;list();return}
+  sws960RollClose(root,()=>{$('swsToolBoxDialog').hidden=false;$('sightMemoOpen957').focus({preventScroll:true})})
  }
  back.onclick=goBack;
  $('sightMemoOpen957').onclick=()=>{$('swsToolBoxDialog').hidden=true;list();root.hidden=false;back.focus({preventScroll:true})};
@@ -6240,7 +6345,7 @@ prefs();unitButtons();setGpi(state.gpi);setMode(state.mode);refreshParts();windo
 #eq961Footer{display:grid;gap:3px;background:var(--evo-bg)}
 #eq961Footer[hidden]{display:none!important}
 #eq961Footer button{min-height:31px;padding:3px 5px;font-size:11px}
-#eq961Footer .eq956-actions:nth-child(2)>button:last-child{background:#c5a064!important;color:#26332e!important}
+
 #eq956Detail .eq956-fields{grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 6px}
 #eq956Detail .eq956-field{grid-template-columns:minmax(0,1fr) minmax(43px,37%);gap:2px;font-size:10px;line-height:1.1;overflow-wrap:anywhere}
 #eq956Detail .eq956-wide{grid-template-columns:65px minmax(0,1fr)}
@@ -6276,4 +6381,67 @@ prefs();unitButtons();setGpi(state.gpi);setMode(state.mode);refreshParts();windo
 #sight960Dialog .sight961-switch button[aria-pressed=true]{background:#344b40!important;color:#fff!important}
 @media(prefers-reduced-motion:reduce){[data-paper-in] .evo-panel,[data-paper-out] .evo-panel,[data-case-in],[data-case-out]{animation:none!important}:is(#eq956Dialog,#sight960Dialog,#focExpertSheet) .evo-panel{animation:none!important}}
 </style>
-<style>.eq961-defaultnote{font-size:10px;color:#625a49;text-align:center;line-height:1.15}.eq961-defaultnote[hidden]{display:none!important}</style></body></html>
+<style>.eq961-defaultnote{font-size:10px;color:#625a49;text-align:center;line-height:1.15}.eq961-defaultnote[hidden]{display:none!important}</style><style id="sws962Layout">
+/* Matched tool footers, stable bottom controls, white/beige storage states. */
+.sws962-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+:is(#swsArrowScaleDialog,#swsFocDialog) .tuning957-footer{flex:none;width:100%;margin-top:auto}
+:is(#swsArrowScaleDialog,#swsFocDialog) .sws962-actions button{min-height:34px;line-height:1.15;font-size:12px!important;padding:4px 3px!important;min-width:0;font-weight:650}
+.sws962-other::before{content:"";display:inline-block;width:12px;height:12px;margin-right:4px;vertical-align:-2px;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2'%3E%3Cpath d='M3 6h7l2 3h9v11H3z'/%3E%3C/svg%3E") center/contain no-repeat;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2'%3E%3Cpath d='M3 6h7l2 3h9v11H3z'/%3E%3C/svg%3E") center/contain no-repeat}
+:is(#swsArrowScaleDialog,#swsFocDialog) .sws962-other{background:#f8f6ee!important;color:#34463e!important;border:1px solid #a8aa99}
+:is(#swsArrowScaleDialog,#swsFocDialog) .tuning957-tabs button[aria-pressed=true]{background:#4e6559!important;color:#fff!important;opacity:1}
+:is(#evoStudySave,#focStudySave,#eq962Save,#focExpertSave,.sight962-save)[data-saved="false"]{background:#c6a064!important;color:#26332e!important;border:1px solid #ad8c54!important}
+:is(#evoStudySave,#focStudySave,#eq962Save,#focExpertSave,.sight962-save)[data-saved="true"]{background:#f8f6ee!important;color:#34463e!important;border:1px solid #a8aa99!important}
+:is(#evoStudySave,#focStudySave,#eq962Save,#focExpertSave,.sight962-save)[data-saved="true"]::before{content:"✓"!important;display:inline-block!important;font-size:15px;font-weight:700;margin-right:5px;width:auto;height:auto;vertical-align:baseline;mask:none!important;-webkit-mask:none!important;background:transparent!important;color:inherit!important}
+:is(#evoStudySave,#focStudySave,#eq962Save,#focExpertSave,.sight962-save)[data-saved="false"]::before{content:""!important;display:inline-block;width:12px;height:12px;margin-right:4px;vertical-align:-2px;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2'%3E%3Cpath d='M4 3h13l4 4v14H3V3zM7 3v6h10V3M7 21v-8h10v8'/%3E%3C/svg%3E") center/contain no-repeat;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2'%3E%3Cpath d='M4 3h13l4 4v14H3V3zM7 3v6h10V3M7 21v-8h10v8'/%3E%3C/svg%3E") center/contain no-repeat}
+#focExpertSave{width:100%;min-height:34px;font-weight:650;margin-top:2px}
+#evoStudyStatus[hidden],#foc-studyStatus[hidden]{display:none!important}
+#eq956Dialog .sws962-switch-confirm{position:fixed;inset:0;z-index:5;background:rgba(27,35,29,.5);display:grid;place-items:center;padding:18px;touch-action:manipulation}
+#eq956Dialog .sws962-switch-confirm>div{width:min(100%,340px);background:#ebe5d3;color:#2f4239;padding:14px;border:1px solid #9f9e8c;border-radius:10px;box-shadow:0 10px 35px #0004;display:grid;gap:8px}
+#eq956Dialog .sws962-switch-confirm p{margin:0;font-size:12px}
+.sws962-confirm-actions{display:grid;gap:6px}
+#eq956Dialog .sws962-confirm-actions button{background:#fbf9f0!important;min-height:37px;color:#34463e!important}
+#eq956Dialog .sws962-confirm-actions button:first-child{background:#c6a064!important}
+#sight960Dialog{--evo-bg:#e8dfca;--evo-fg:#2e4038;--evo-muted:#4b5b51;--evo-card:#f8f6ee;--evo-line:#b4b5a5}
+#sight960Dialog .sight960-panel{background:#e8dfca!important;color:#2e4038!important;height:min(96dvh,820px);max-height:calc(100dvh - 6px);padding:8px 10px max(8px,env(safe-area-inset-bottom));gap:4px}
+#sight960Dialog .sight960-panel>header,#sight961Footer,#sight960Status{flex:none}
+#sight960Dialog #sight960Body{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain}
+#sight960Dialog .sight962-form{display:grid;gap:5px;align-content:start}
+#sight960Dialog .sight962-name{display:flex;align-items:end;gap:5px}
+#sight960Dialog .sight962-name>.sight960-field{flex:1;min-width:0}
+#sight960Dialog .sight962-types{display:grid;grid-template-columns:1.15fr 1fr;gap:7px}
+#sight960Dialog .sight961-switch{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:3px}
+#sight960Dialog .sight961-switch button{min-height:28px;font-size:11px}
+#sight960Dialog .sight961-switch button[aria-pressed=true]{background:#4e6559!important;color:white!important;opacity:1}
+#sight960Dialog .sight961-switch button:disabled{opacity:1}
+#sight960Dialog .sight960-editvisual{display:grid;grid-template-columns:54px 1fr;align-items:center;gap:7px;min-height:68px}
+#sight960Dialog .sight960-editvisual svg{width:51px;height:78px}
+#sight960Dialog .sight962-readvisual{grid-template-columns:54px 1fr}
+#sight960Dialog .sight960-palette{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:3px}
+#sight960Dialog .sight960-palette button{height:25px;min-height:25px;border-radius:4px}
+#sight960Dialog .sight962-colorchip{display:block;width:35px;height:23px;border:1px solid #8e9a8c;border-radius:4px;margin-top:4px}
+#sight960Dialog .sight962-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 7px}
+#sight960Dialog .sight960-field{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;align-items:start;font-size:10px;line-height:1.12;color:#4b5b51!important;min-width:0}
+#sight960Dialog .sight962-wide{grid-template-columns:75px minmax(0,1fr);align-items:center;min-width:0}
+#sight960Dialog :is(input,select,textarea,.sight962-value){min-width:0;max-width:100%;min-height:29px;box-sizing:border-box;background:#f8f6ee!important;color:#293c33!important;border:1px solid #b4b5a5!important;border-radius:4px;padding:3px 5px!important;font-size:16px!important;line-height:1.2}
+#sight960Dialog .sight962-value{display:block;font-size:13px!important;white-space:pre-wrap;overflow-wrap:anywhere;min-height:26px}
+#sight960Dialog textarea{height:33px;resize:vertical}
+#sight960Dialog .sight960-editrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 31px;gap:4px;align-items:center}
+#sight960Dialog .sight962-rows{gap:3px}
+#sight960Dialog .sight962-rowhead{font-size:10px;color:#4b5b51}
+#sight960Dialog .sight962-addrow{min-height:28px}
+#sight960Dialog .sight962-footer{display:flex;gap:5px}
+#sight960Dialog .sight962-footer button{flex:1;min-height:36px}#sight960Dialog .sight962-save:disabled{opacity:1}
+#sight961Footer{padding:4px 0 0;background:#e8dfca!important}
+#sight960Dialog :is(.sight960-card,.sight962-addrow,.sight962-name>button,.sight962-footer button){background:#f8f6ee;color:#34463e;border:1px solid #b4b5a5;border-radius:5px}
+#sight960Dialog button[data-icon959=copy]::before{content:"⧉";margin-right:4px}
+#sight960Dialog button[data-icon959=trash]::before{content:"♲";margin-right:4px}
+@media(max-height:740px){#sight960Dialog .sight962-form{gap:3px}#sight960Dialog .sight962-grid{gap:3px 6px}#sight960Dialog .sight960-editvisual svg{height:60px}#sight960Dialog .sight960-editvisual{min-height:60px}#sight960Dialog :is(input,select,.sight962-value){min-height:27px}}
+
+:is(#swsArrowScaleDialog,#swsFocDialog){align-items:flex-end!important}
+#swsArrowScaleDialog .evo-scale,#swsFocDialog .foc-panel{padding-inline:9px;padding-bottom:max(8px,env(safe-area-inset-bottom))}
+#swsArrowScaleDialog .tuning957-footer,#swsFocDialog .tuning957-footer{position:sticky;bottom:0;gap:4px;padding:2px 0 0;background:#e8dfca!important;flex:none;z-index:3}
+:is(#swsArrowScaleDialog,#swsFocDialog) .tuning957-tabs button{height:32px;min-height:32px;padding:3px;font-size:12px}
+:is(#swsArrowScaleDialog,#swsFocDialog) .sws962-actions button{height:35px;min-height:35px}
+@media(max-height:690px){#swsFocDialog #foc-chart{max-height:max(170px,calc(100dvh - 390px))}}
+</style>
+</body></html>

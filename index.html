@@ -5446,7 +5446,7 @@ function showInfo(){
  function updateContext(){
   const ss=el('foc-spineSummary');
   // Simulation controls never compare against or write to registered arrows.
-  if(foc()&&trialStart){const a=arrowDraft();const baseline=trialStart;const q=baseline.foc;const sig=(x)=>JSON.stringify([Number(x.spine),Math.round(Number(x.length)*1000),Number(x.point),Number(x.gpi),x.parts,x.partMissing,x.colors,x.mode]);const changed=sig({spine:v[0],length:el('swsFocDialog').hidden?v[1]*25.4:foc().get().length,point:el('swsFocDialog').hidden?v[2]:foc().get().point,...Object.fromEntries(['gpi','parts','partMissing','colors','mode'].map(k=>[k,foc().get()[k]]))})!==sig({...q,spine:baseline.v[0]});for(const id of ['evoStudySave','focStudySave']){const b=el(id);sws962PaintSave(b,!changed&&!!a.id);b.disabled=!changed&&!!a.id;}}
+  if(trialStart&&foc()){const a=arrowDraft();const baseline=trialStart;const q=baseline.foc;const sig=(x)=>JSON.stringify([Number(x.spine),Math.round(Number(x.length)*1000),Number(x.point),Number(x.gpi),x.parts,x.partMissing,x.colors,x.mode]);const changed=sig({spine:v[0],length:el('swsFocDialog').hidden?v[1]*25.4:foc().get().length,point:el('swsFocDialog').hidden?v[2]:foc().get().point,...Object.fromEntries(['gpi','parts','partMissing','colors','mode'].map(k=>[k,foc().get()[k]]))})!==sig({...q,spine:baseline.v[0]});for(const id of ['evoStudySave','focStudySave']){const b=el(id);sws962PaintSave(b,!changed&&!!a.id);b.disabled=!changed&&!!a.id;}}
   if(ss)ss.textContent='SP '+displayValue(0,v[0])+' · '+displayValue(3,v[3])+' lb · DL '+displayValue(4,v[4])+' '+unit;
  }
  window.swsTuningUpdateContext=updateContext;
